@@ -7,8 +7,10 @@ Under Ubuntu 14.04
 ```bash
 sudo apt-get install libnetcdf-dev netcdf-bin libopenmpi-dev gfortran build-essential
 ```
-Under Linux in general, and nic4 in particular
-``` lalala
+Intel compilers under Linux in general, and nic4 in particular
+```download zlib, szlib, hdf5, netcdf4 and netcdf-fortran libraries, and install them all in the directory of your choice using "configure --prefix=/my/directory"
+For hdf5, don't forget to use "--with-zlib=/my/directory --with szip=/my/directory --enable-parallel"
+For netcdf4, don't forget to use "--enable-netcdf-4"
 ```
 
 ## XIOS 1
@@ -50,7 +52,6 @@ In /home/abarth/src/NEMOGCM/ARCH/OLD/arch-gfortran_linux.fcm
 ### Generate the NEMO configuration
 
 The following command creates the NEMO configuration and compiles the code:
-
 ```bash
 cd CONFIG
 ./makenemo -m gfortran_linux -r GYRE -n MY_GYRE add_key "key_iomput key_mpp_mpi"
