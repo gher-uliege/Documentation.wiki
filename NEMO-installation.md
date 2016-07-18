@@ -2,17 +2,13 @@
 
 ## NetCDF
 
-
 Under Ubuntu 14.04
 
 ```bash
 sudo apt-get install libnetcdf-dev netcdf-bin libopenmpi-dev gfortran build-essential
 ```
 
-
-
 ## XIOS 1
-
 
 ```bash
 cd src
