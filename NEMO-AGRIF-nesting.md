@@ -1,0 +1,1 @@
+This is how I installed a nested grid in NEMO :
