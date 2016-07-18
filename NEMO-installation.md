@@ -9,10 +9,10 @@ sudo apt-get install libnetcdf-dev netcdf-bin libopenmpi-dev gfortran build-esse
 ```
 Intel compilers under Linux in general, and nic4 in particular
 ```bash
-download zlib, szlib, hdf5, netcdf4 and netcdf-fortran libraries, and install them all in the directory of your choice using "configure --prefix=/my/directory", then make, the make install.
-I found that parallel compilation (make -j) sometimes fails while a simple make will work.
+download zlib, szlib, hdf5, netcdf4 and netcdf-fortran libraries, and install them all in the directory of your choice using "configure --prefix=/my/directory", then "make", then "make install".
+I found that parallel compilation ("make -j") sometimes fails while a simple "make" will work.
 For hdf5, don't forget to configure using "--with-zlib=/my/directory --with szip=/my/directory --enable-parallel"
-For netcdf4, don't forget to configure using "--enable-netcdf-4"
+For netcdf4, don't forget to configure using "--enable-netcdf-4".
 ```
 
 ## XIOS 1
