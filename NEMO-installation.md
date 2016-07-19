@@ -23,6 +23,7 @@ svn co -r 703 http://forge.ipsl.jussieu.fr/ioserver/svn/XIOS/branchs/xios-1.0 xi
 cd xios-1.0/
 ./make_xios --arch GCC_LINUX --netcdf_lib netcdf4_seq
 ```
+If you installed the parallel version of hdf5 and netcdf4, then you don't need the last option in the make_xios command
 
 ## NEMO
 
