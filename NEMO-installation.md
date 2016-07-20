@@ -13,6 +13,8 @@ download zlib, szlib, hdf5, netcdf4 and netcdf-fortran libraries, and install th
 I found that parallel compilation ("make -j") sometimes fails while a simple "make" will work.
 For hdf5, don't forget to configure using "--with-zlib=/my/directory --with szip=/my/directory --enable-parallel"
 For netcdf4, don't forget to configure using "--enable-netcdf-4".
+I found that xios-1.0 does NOT like the couple netcdf-4.4.4 -- hdf5 1.10. I had to revert to hdf5 1.8.2, netcdf 4.3.2 and netcdf-fortran 4.4.3. Don't forget to set the environment variables CC,FC,F77,LDFLAGS,CFLAGS,FCFLAGS,FFLAGS. For the 3 last ones, I used -fPIC (for hdf5 AND netcdf4 AND netcdf-fortran). Without fPIC netcdf wouldn't compile.
+Still, some netcdf-fortran "make check" test would NOT pass, but the library works and is used for nco tools, gher tools, gher model, xios and nemo, all without errors.
 ```
 
 ## XIOS 1
