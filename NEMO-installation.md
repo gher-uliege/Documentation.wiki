@@ -30,7 +30,7 @@ If you installed the parallel version of hdf5 and netcdf4, then you don't need t
 In /home/abarth/src/NEMOGCM/ARCH/OLD/arch-gfortran_linux.fcm
 
 ```
-%XIOS_HOME           /home/abarth/src/xios-2.0
+%XIOS_HOME           /home/abarth/src/xios-1.0
 %XIOS_INC            -I%XIOS_HOME/inc 
 %XIOS_LIB            -L%XIOS_HOME/lib -lxios
 %NCDF_INC            -I/usr/include
