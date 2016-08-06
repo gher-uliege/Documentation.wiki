@@ -9,5 +9,6 @@ If a hydrodynamical model blows up, here is a list what can be done to investiga
 * check minimum depth of the bathymetry (unless your model supports "dry" grid cells)
 * check the steepness of the bathymetry for terrain following coordinate model
 * use a model spin-up to dissipate surface gravity waves. For example use a very small time step (and possibly an enhanced viscosity) and use the time-averaged simulation or the last time step as your new initial condition (and then use normal values for your time step and viscosity.
+* if an unrealistic current renders the model unstable, check if the vertical profile is barotropic or baroclinic
 
 (Please add additional ideas for troubleshooting an ocean model)
