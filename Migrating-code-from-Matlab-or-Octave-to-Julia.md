@@ -17,7 +17,8 @@ b[1] = 0
 * `[1:3]` is valid but it is an array of a range (`Array{UnitRange{Int64},1}`) in Julia. If you want an array of number from 1 to 3, use `[1:3;]` (returning an array) or `1:3` (returning a range).
 
 * operator precedence is different. In matlab `true & 3 < 2` is evaluated as `true & (3 < 2)` and is thus `false`, while in Julia (version 0.5.0), `true & 3 < 2` is evaluated as `(true & 3) < 2` and is `true` (since `true & 3` is 1).
-
+Here is more information about operator precedence in [julia](http://docs.julialang.org/en/release-0.5/manual/mathematical-operations/#operator-precedence) and 
+[matlab](https://nl.mathworks.com/help/matlab/matlab_prog/operator-precedence.html).
 
 
 # Other
