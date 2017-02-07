@@ -28,5 +28,5 @@ Here is more information about operator precedence in [julia](http://docs.julial
 * remove "shading flat"
 * function calls: clf -> clf()
 
-See also https://juliakorea.github.io/latest/manual/noteworthy-differences.html.
+See also http://docs.julialang.org/en/stable/manual/noteworthy-differences/.
 
