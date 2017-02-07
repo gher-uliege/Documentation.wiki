@@ -19,7 +19,7 @@ b[1] = 0
 * operator precedence is different. In matlab `true & 3 < 2` is evaluated as `true & (3 < 2)` and is thus `false`, while in Julia (version 0.5.0), `true & 3 < 2` is evaluated as `(true & 3) < 2` and is `true` (since `true & 3` is 1).
 Here is more information about operator precedence in [julia](http://docs.julialang.org/en/release-0.5/manual/mathematical-operations/#operator-precedence) and 
 [matlab](https://nl.mathworks.com/help/matlab/matlab_prog/operator-precedence.html).
-
+In Julia, `true && 3 < 2` returns `false`, as expected.
 
 # Other
 
