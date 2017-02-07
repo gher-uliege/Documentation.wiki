@@ -1,7 +1,7 @@
 
 # Syntax changes
 
-* place string in double quotes
+* place strings in double quotes: `'hello'` -> `"hello"`
 * indexes uses square brackets
 * functions always end with `end`
 * beware Julia does much less copies than Matlab/Octave (e.g. during assignmement, reshape, ...)
