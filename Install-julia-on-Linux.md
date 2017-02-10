@@ -1,9 +1,9 @@
 
-It is quite simple to install julia, the programming language, but in order to be productive you probably need to installed several other packages. The instructions here were tested on Ubuntu 14.04.
+It is quite simple to install Julia, the programming language, but in order to be productive you probably need to installed several other packages. The instructions here were tested on Ubuntu 14.04.
 
 # Python
 
-Adapat the environement variable `PATH`:
+First, adapt the environment variable `PATH`:
 
 ```bash
 export PATH="$HOME/opt/julia-0.5.0/bin:$HOME/.local/bin:$PATH"
@@ -73,7 +73,7 @@ Pkg.add("MAT")
 
 ```
 
-# Setup the environement
+# Setup the environment
 
 Add the following to your file `~/.bashrc` (create the file if it does not exist):
 
@@ -130,3 +130,14 @@ File "/home/abarth/.local/lib/python3.4/site-packages/packaging/requirements.py"
     MARKER_EXPR = originalTextFor(MARKER_EXPR())("marker")
 TypeError: __call__() missing 1 required positional argument: 'name'
 ```
+
+<!--  LocalWords:  sudo dev libzmq libffi tk jupyter carioffi pyplot
+ -->
+<!--  LocalWords:  matplotlib cairocffi backend GTK Agg agg mkdir cd
+ -->
+<!--  LocalWords:  wget xvf mv julia PyPlot IJulia NetCDF bashrc EOF
+ -->
+<!--  LocalWords:  ENV joinpath eval init async SyntaxError ubuntu
+ -->
+<!--  LocalWords:  ImportError EXPR originalTextFor TypeError
+ -->
