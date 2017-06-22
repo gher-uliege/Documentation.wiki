@@ -95,9 +95,9 @@ http://stackoverflow.com/questions/1365541/how-to-move-files-from-one-git-repo-t
 
 ### Documentation
 
-Follow the instructions from https://git-scm.com/book/en/v2/Git-and-Other-Systems-Migrating-to-Git.<br>
-Using a recent version of git might help avoid some errors: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git.<br>
-If you messed up with the author names: https://help.github.com/articles/changing-author-info/.<br>
+* Follow the instructions from<br> https://git-scm.com/book/en/v2/Git-and-Other-Systems-Migrating-to-Git.
+* Using a recent version of git might help avoid some errors:<br> https://git-scm.com/book/en/v2/Getting-Started-Installing-Git.
+* If you messed up with the author names:<br> https://help.github.com/articles/changing-author-info/.
 
 ### Comparison with SVN
 
