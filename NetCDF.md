@@ -21,12 +21,13 @@ There are several ways to have a quick view of the content of a NetCDF file:
  
 This approach is generally the easiest one provided you find a library which was compiled with the same compile you plan to use (gnu `gfortran` for example). Make sure you install development libraries and Fortran interface libraries. If this approach does not work you will need to compile netCDF yourself as explained in the following
 
-
 ### Download the sources if you do not find libraries
 
 The following instructions describe the installation of the NetCDF 4 library, with the [HDF5](http://www.hdfgroup.org/HDF5/) storage format.
 
-The installation of the packages and libraries was performed on '''nic3''' in the directory'' /u/mc'' and on the computer '''gher01''' in the directory ''/usr/local''.
+The installation of the packages and libraries was performed on:
+* `nic3` in the directory /u/mc
+* on the computer `gher01` in the directory ''/usr/local''.
 
 
 * Download the NetCDF sources from Unidata webpage:
