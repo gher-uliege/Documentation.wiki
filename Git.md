@@ -24,6 +24,11 @@ add the following lines to your `~/.bash_profile`
 **Source:** https://coderwall.com/p/fasnya/add-git-branch-name-to-bash-prompt<br>
 (but probably also described in the [reference book](https://git-scm.com/book/en/v2)).
 
+#### Auto-completion
+
+https://git-scm.com/book/en/v1/Git-Basics-Tips-and-Tricks<br>
+Download from https://github.com/git/git/blob/master/contrib/completion/git-completion.bash 
+
 ## Basic commands
 
 ### General
