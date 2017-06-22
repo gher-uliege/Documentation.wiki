@@ -53,7 +53,7 @@ Note that you may have to modify the '''makefile''' before compilation of the co
 ```bash
 ncclamp northsea_TSM.nc TSM nan -999 eq
 replaces all the NaN's by -999
-```bash
+```
 
 #### CDO 
 
