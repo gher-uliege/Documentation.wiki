@@ -36,7 +36,7 @@ However it is often easier to type the issue in a google search bar and find the
 GitHub is an online project hosting using Git. GHER has now an account on GitHub to store the code and software: https://github.com/gher-ulg <br>
 You need to [https://help.github.com/articles/signing-up-for-a-new-github-account/ create an account in GitHub] in order to be able to contribute to existing codes or to upload yours before the gher-ulg administrator can add you as a member of the organization.
 
-[[File:GithubGher.png|500px]]
+![githubgher](https://user-images.githubusercontent.com/11868914/27437272-0b13c3c6-5762-11e7-9e7f-827cac624a3e.png)
 
 Once that is done, if your code is uploaded in a repository within https://github.com/gher-ulg/, the other members of the organization can directly edit the code.
 
@@ -45,7 +45,8 @@ Once that is done, if your code is uploaded in a repository within https://githu
 Some repositories are also preserved using [zenodo](https://zenodo.org).<br>
 This means that every time you create a release (it has to be done through the GitHub webpage, not with the command line), a publication and a DOI will be generated in zenodo (see image below). That release of the code can then be obtained from zenodo and cited properly.
 
-[[File:Zenodo example.png|500px]]
+![zenodo_example](https://user-images.githubusercontent.com/11868914/27437289-13f2476a-5762-11e7-93b1-617bfbac77d7.png)
+
 
 ## Troubleshooting & FAQ
 
