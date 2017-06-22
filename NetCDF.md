@@ -27,16 +27,20 @@ The following instructions describe the installation of the NetCDF 4 library, wi
 
 The installation of the packages and libraries was performed on:
 * `nic3` in the directory /u/mc
-* on the computer `gher01` in the directory ''/usr/local''.
+* `gher01` in the directory ''/usr/local''.
 
 
 * Download the NetCDF sources from Unidata webpage:
- wget ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf.tar.gz
+```bash
+wget ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf.tar.gz
+```
 
 * Extract the archive:
- tar -xvf netcdf.tar.gz
+```bash
+tar -xvf netcdf.tar.gz
+```
 
-==== Compilation with Intel Compilers ====
+==== Compilation with Intel Compilers 
 
 Intel compilers are available for free non-commercial download at http://software.intel.com/en-us/articles/non-commercial-software-download/
 
@@ -50,25 +54,27 @@ Intel compilers are available for free non-commercial download at http://softwar
  tar -xvf hdf5-1.8.13.tar.gz
  tar -xvf zlib-1.2.8.tar.gz
 
-* Install  '''zlib''' first
-
+* Install `zlib` first
+```bash
  cd /u/mc/zlib-1.2.8
  ./configure --prefix=/u/mc
  make
  make install
+```
 
 * Install '''HDF5'''
-
+```bash
  cd /u/mc/hdf5-1.8.13
  ./configure --prefix=/u/mc
  make
  make check
  make install
+```
 
-'''Notes:'''
-# if you want to be sure to have the last version of zlib and hdf5, check ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf-4/
-# that the '''make''' operation can take quite a long time.
-# replace /u/mc by /usr/local (or something else) for an installation on you machine
+*Notes:*
+1. if you want to be sure to have the last version of zlib and hdf5, check ftp://ftp.unidata.ucar.edu/pub/netcdf/netcdf-4/
+2. that the `make` operation can take quite a long time.
+3. replace /u/mc by /usr/local (or something else) for an installation on you machine
 
 ==== Compile ====
 
