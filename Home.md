@@ -1,4 +1,4 @@
-Welcome to the GHER documation wiki!
+Welcome to the GHER documentation wiki!
 
 ## GHER software tools
 
