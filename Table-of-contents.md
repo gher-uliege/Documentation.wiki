@@ -1,6 +1,0 @@
-* [GHER software tools](#gher-software-tools)
-         * [Interpolation](#interpolation)
-         * [Data assimilation](#data-assimilation)
-         * [Octave/Matlab toolboxes](#octavematlab-toolboxes)
-         * [Models](#models)
-         * [Misc](#misc)
