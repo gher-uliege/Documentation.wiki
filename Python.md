@@ -289,6 +289,7 @@ pip install virtualenvwrapper
 export WORKON_HOME=/home/ctroupin/Software/Python/Envs
 export PROJECT_HOME=/home/ctroupin/Projects/Python
 source /usr/local/bin/virtualenvwrapper.sh
+```
 
 These 3 lines can be added in the *.bashrc* file.
 
