@@ -18,14 +18,16 @@ There are several ways to have a quick view of the content of a NetCDF file:
 ## Installation of the NetCDF library 
 
 ### Use a package manager to download libraries
+See for example https://launchpad.net/ubuntu/+source/netcdf for Ubuntu distribution.
 
+### Build from source
 Follow the instruction from http://www.unidata.ucar.edu/software/netcdf/docs/getting_and_building_netcdf.html
 
 ## Operations on NetCDF files
 
 ### ncdump 
 
-The command `ncdump` allows the user to examine the content of a NetCDF file.
+The command `ncdump` allows users to examine the content of a NetCDF file.
 
 Examples are available here: http://www.unidata.ucar.edu/software/netcdf/workshops/2011/utilities/NcdumpExamples.html
 
@@ -38,9 +40,8 @@ ncdump -h time file.nc
 #### Display a given variable
 
 ```bash
- ncdump -v time file.nc
+ncdump -v time file.nc
 ```
-
 #### netCDF Operator (NCO)
 
 NetCDF Operator ([NCO](http://nco.sourceforge.net/)) is a set of command-line programs that take netCDF files as input and perform operations on their content.
