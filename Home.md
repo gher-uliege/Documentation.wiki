@@ -68,7 +68,7 @@ Another set of tools useful in oceanography and numerical modeling.
 
 ### Editors and word processors
 
--   [LaTeX](LaTeX "wikilink"): a document preparation system.
+-   [LaTeX](LaTeX "wikilink"), a document preparation system.
 -   [Pandoc](http://pandoc.org/), a universal document converter.
 
 ### Presentations
