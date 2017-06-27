@@ -1,5 +1,4 @@
-[Octave](http://www.octave.org) can be considered as an alternative to
-Matlab.    
+[Octave](http://www.octave.org) is a scientific programming language than can be considered as a free alternative to Matlab.    
 
 Introduction
 ------------
