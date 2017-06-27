@@ -34,8 +34,8 @@ sudo chgrp -R subversion /home/svn
 Add a user to subversion
 ========================
 
--   create a user account on modb which belongs to the
-    group "subversion". From the command line:
+Create a user account on modb which belongs to the group "subversion".    
+From the command line:
 
 ```bash
 sudo adduser aalvera
@@ -59,7 +59,7 @@ Typical layout of a repository
 
 For example, your repository might look like:
 
-/`\
+```bash
   calc/
      trunk/
      tags/
@@ -72,7 +72,7 @@ For example, your repository might look like:
      trunk/
      tags/
      branches/
-
+```
 trunk 
 :   common development version
 
@@ -211,25 +211,22 @@ Copy your SSH key to modb:
 ssh-copy-id -i ~/.ssh/id_rsa.pub modb
 ```
 
-Quick summary of the commands you need
---------------------------------------
+Main commands you will need
+---------------------------
 
-Excecute the commands on your computer at the directory where your copy
-of the project is found
+Execute the commands on your computer at the directory where your copy
+of the project is found.
 
 List existing projects
 
 ```bash
 svn list svn+ssh://username@modb.oce.ulg.ac.be/home/svn/repos
 ```
-
 Download a project, for example Gher3D:
-
 
 ```bash
 svn checkout svn+ssh://username@modb.oce.ulg.ac.be/home/svn/repos/Gher3D/trunk local-directory
 ```
-
 If you downloaded the files before, update your local version with the
 command:
 ```bash
@@ -249,9 +246,7 @@ To actually commit these changes on the server, use
 ```bash
 svn commit -m "some comments"
 ```
-
-For a good tracking of the changes, try to add comments when you do the
-*commit*.
+For a good tracking of the changes, try to add comments when you do the *commit*.
 
 Download a project under SVN
 ----------------------------
@@ -291,7 +286,7 @@ The trunk is copied to a directory under tags:
 svn copy svn+ssh://modb.oce.ulg.ac.be/home/svn/repos/projectA/trunk svn+ssh://modb.oce.ulg.ac.be/home/svn/repos/projectA/tags/r1.1 -m 'release 1.1'
 ```
 
-Subversion stores only differences between files. The command "svn copy"
+Subversion stores only differences between files. The command `svn copy`
 does thus not physically copy the whole repository. To checkout a
 particular release, we need only to specify its location:
 
@@ -302,14 +297,12 @@ svn co svn+ssh://modb.oce.ulg.ac.be/home/svn/repos/projectA/tags/r1.1 project
 ### Branch(es)
 
 Now the *trunk* is copied to the directory *branch*:
-
 ```bash
 svn copy svn+ssh://modb.oce.ulg.ac.be/home/svn/repos/projectA/trunk \
          svn+ssh://modb.oce.ulg.ac.be/home/svn/repos/projectA/branches/parallel -m 'MPI version'
 ```
 
 To checkout a branch, we need only to specify its location:
-
 ```bash
 svn co svn+ssh://modb.oce.ulg.ac.be/home/svn/repos/projectA/branches/parallel projectA
 ```
@@ -370,7 +363,7 @@ changes is very easy.
 
 ### History of a file
 
-Use the command *svn log* with the name of the file as argument. The log
+Use the command `svn log` with the name of the file as argument. The log
 indicates:
 
 -   who modified the file and when it was modified
@@ -569,15 +562,17 @@ Notes and caveats
 ### Change the permissions of a file
 
 For example to set a file permission to executable), do not use
-
-`chmod +x filename`\
-`svn commit -m 'changed permission'`
+```bash
+chmod +x filename
+svn commit -m 'changed permission'
+```
 
 since no change on the file will be captured by svn. The solution is to
 use
-
-`svn propset `[`svn:executable`](svn:executable)` '*' filename`\
-`svn commit -m 'changed permission'`
+```bash
+svn propset `[`svn:executable`](svn:executable)` '*' filename
+svn commit -m 'changed permission'
+```
 
 **Source:**
 <http://lexfridman.com/blogs/research/2011/02/21/executable-files-in-svn/>
@@ -585,11 +580,11 @@ use
 ### 'out of date' error during the commit
 
 The message looks like
-
-`Transmitting file data .......svn: Commit failed (details follow):                                  `\
-`svn: While preparing 'filename' for commit`\
-`svn: File 'filename' is out of date `
-
+```bash
+Transmitting file data .......svn: Commit failed (details follow):                               
+svn: While preparing 'filename' for commit
+svn: File 'filename' is out of date 
+```
 **Possible solution:** use the *update* command
 
 ```bash
@@ -601,12 +596,14 @@ svn commit -m 'another message'
 ```
 
 ### Add only new files to subversion
-
-`svn add *`
+```bash
+svn add *
+```
 
 will work but gives warning messages. Another solution is
-
-`svn status | grep -v "^.[ \t]*\..*" | grep "^?" | awk '{print $2}' | xargs svn add`
+```bash
+svn status | grep -v "^.[ \t]*\..*" | grep "^?" | awk '{print $2}' | xargs svn add
+```
 
 which looks for files of which the status is **?**
 
