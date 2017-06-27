@@ -121,7 +121,7 @@ to easily create simple vector figures with latex formulas and text.
 Various output formats are available: eps, pdf, svg, and all the bitmap
 formats (png, tiff, jpg etc).
 
-https://user-images.githubusercontent.com/11868914/27579638-846e837c-5b28-11e7-88bd-0720110db0d8.png
+![xfig1](https://user-images.githubusercontent.com/11868914/27579638-846e837c-5b28-11e7-88bd-0720110db0d8.png)
 
 ### TeXgraph
 
