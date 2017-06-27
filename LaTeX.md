@@ -126,7 +126,7 @@ article typed in LaTeX, then it is easy to create a presentation.
 [Beamer](http://latex-beamer.sourceforge.net/) is a LaTeX class for
 generating presentations.
 
-The complete documentation is available at
+The complete documentation is available at    
 <http://archive.cs.uu.nl/mirror/CTAN/macros/latex/contrib/beamer/doc/beameruserguide.pdf>
 
 and the wikibook at: <http://en.wikibooks.org/wiki/LaTeX/Presentations>
@@ -146,7 +146,7 @@ To change the colors: <http://en.wikibooks.org/wiki/LaTeX/Presentations>
 
 #### Tips
 
--   Transparent background:
+-   Transparent background:    
     <http://tex.stackexchange.com/questions/74038/transparent-image-background-in-beamer>
 
 ### Prosper
@@ -213,9 +213,7 @@ you need to use the postscript file.
 #### baposter
 
 The package [basposter](http://www.brian-amberg.de/uni/poster/) is an
-easy-to-use alternative to AO. Check the
-[Template](http://modb.oce.ulg.ac.be/mediawiki/index.php?title=LaTeX&action=edit&section=18)
-section.
+easy-to-use alternative to AO. 
 
 #### beamerposter
 
@@ -237,12 +235,4 @@ or url's.
 -   For original examples, check out:
     -   <http://mashable.com/2011/07/23/creative-qr-codes/>
     -   <http://aljiro.com/blog/tutorial/designer-qr-codes-how-to-make-your-own/>
-
-
-Templates
----------
-
-[Latex\_GHER\_templates](Latex_GHER_templates "wikilink"): in this page
-we provide templates for posters and presentations with a GHER style.
-
 
