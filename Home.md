@@ -96,9 +96,6 @@ Another set of tools useful in oceanography and numerical modeling.
 -   [Dropbox](https://www.dropbox.com): useful when having to share very large files, or to make a backup. 
 -   [ULg merci](https://edc.ulg.ac.be/merci/upload.pl): in-house service; login necessary; especially useful for messages involving very large files.
 
-But remember there is also the in
-    house service [merci](https://edc.ulg.ac.be/merci)).
-
 ### Remote access and desktop virtualization
 
 -   [XMing](http://www.straightrunning.com/XmingNotes/): open-source
