@@ -7,7 +7,7 @@ Installation
 ------------
 
 Get source from the *Comprehensive R Archive Network*
-[CRAN](https://cran.r-project.org/), then the usual steps:
+([CRAN](https://cran.r-project.org/)), then the perform usual steps:
 ```bash
 ./configure
 make
