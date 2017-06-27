@@ -17,8 +17,15 @@ http://leafletjs.com/reference-1.0.3.html#tilelayer
 
 ### WMS
 
-Straightforward if you have a Web Map Service
+Straightforward if you have a Web Map Service.    
+Example with [SOCIB](https://www.socib.es) salinity from operational model
 
+```javascript
+var wmopWMS = "http://thredds.socib.es/thredds/wms/operational_models/oceanographical/hydrodynamics/model_run_aggregation/wmop/wmop_best.ncd";
+var wmopTemperatureLayer = L.tileLayer.wms(wmopWMS, {
+				layers: 'salt',
+}).addTo(map)
+```
 More info:    
 http://leafletjs.com/reference-1.0.3.html#tilelayer-wms
 
