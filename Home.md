@@ -71,6 +71,13 @@ Another set of tools useful in oceanography and numerical modeling.
 -   [LaTeX](LaTeX "wikilink"): a document preparation system.
 -   [Pandoc](http://pandoc.org/), a universal document converter.
 
+### Presentations
+
+-   [Impress](https://github.com/bartaz/impress.js/): a javascript tool
+    for presentations *à la* Prezi, but needs editing of hml5/css pages.
+    Install on your machine if you want to be able to make
+    presentations off-line.
+
 ### Linux
 
 -   [Linux tips](Linux_tips "wikilink"): useful commands for particular
@@ -91,8 +98,6 @@ Another set of tools useful in oceanography and numerical modeling.
 
 But remember there is also the in
     house service [merci](https://edc.ulg.ac.be/merci)).
-
-
 
 ### Remote access and desktop virtualization
 
@@ -120,32 +125,11 @@ snapshot tool)
 ### Misc
 
 -   [ Visualization and drawing ](Programs_for_visualization "wikilink")
--   [How to use OPeNDAP](How_to_use_OPeNDAP "wikilink")
--   [List of commands for
-    newbies](List_of_commands_for_newbies "wikilink")
 -   [Simple Linux Utility for Resource
     Management](Simple_Linux_Utility_for_Resource_Management "wikilink"):
     SLURM
--   Optical Character Recognition: <http://www.free-ocr.com/>
-
-Useful to convert a pdf into text, when acrobat does not recognize
-properly the strings.
-
 -   [Manipulations on pdf files](Manipulations_on_pdf_files "wikilink"):
     tools that allow for modifications on pdf files.
-
-
-
--   [Tricider](https://tricider.com): a tool for brainstorming
-    and votes. Submit one question and get ideas!
-
--   [Impress](https://github.com/bartaz/impress.js/): a javascript tool
-    for presentations à la Prezi, but needs editing of hml5/css pages.
-    Install on your machine if you want to be able to make
-    presentations off-line.
-
-<!-- -->
-
 -   [Mathjax](http://www.mathjax.org/): a javascript collection to be
     able to use Latex formulas (including definition of functions) in
     html pages. Note that \$ \$ needs to be replaced by $$ in
