@@ -58,28 +58,18 @@ Another set of tools useful in oceanography and numerical modeling.
     (under construction).
 -   [JavaScript](JavaScript "wikilink"): dynamic programming language.
 -   [R](R "wikilink"): statistical computing and graphic.
--   [GoogleEarth](GoogleEarth "wikilink"): nice stuffs to do in
-    oceanography (under construction).
 -   [Tcl/Tk](Tcl/Tk "wikilink"): a scripting language for GUIs
     (among others).
 
 ### Version control systems
 
--   [git](), a distributed version control system
+-   [git](https://github.com/gher-ulg/Documentation/wiki/Git), a distributed version control system
 -   [Subversion](Subversion "wikilink") (SVN), a version control system
-
-### Compilers
-
--   [g95](http://www.g95.org): g95 has a good support for the Fortran
-    1995 standard
--   [gfortran](http://gcc.gnu.org/wiki/GFortran): gfortran supports
-    OpenMP
--   [ifort](http://software.intel.com/en-us/articles/non-commercial-software-download/):
-    Intel compilers
 
 ### Editors and word processors
 
 -   [LaTeX](LaTeX "wikilink"): a document preparation system.
+-   [Pandoc](http://pandoc.org/), a universal document converter.
 
 ### Linux
 
@@ -91,6 +81,18 @@ Another set of tools useful in oceanography and numerical modeling.
 -   [Debugging in LINUX/UNIX](Debugging_in_LINUX/UNIX "wikilink")
 -   [Debugging in Matlab/Octave](Debugging_in_Matlab/Octave "wikilink")
 -   [Advanced Bash-Scripting Guide](http://tldp.org/LDP/abs/html/)
+
+### Cloud storage and large file exchange
+
+-   [Google drive](http://drive.google.com/): useful when several simultaneous editors.
+-   [DOX](https://dox.ulg.ac.be/index.php/login): storage service for the ULg staff. 
+-   [Dropbox](https://www.dropbox.com): useful when having to share very large files, or to make a backup. 
+-   [ULg merci](https://edc.ulg.ac.be/merci/upload.pl): in-house service; login necessary; especially useful for messages involving very large files.
+
+But remember there is also the in
+    house service [merci](https://edc.ulg.ac.be/merci)).
+
+
 
 ### Remote access and desktop virtualization
 
@@ -132,22 +134,10 @@ properly the strings.
 -   [Manipulations on pdf files](Manipulations_on_pdf_files "wikilink"):
     tools that allow for modifications on pdf files.
 
-<!-- -->
 
--   [Dropbox](https://www.dropbox.com): a file hosting service. The free
-    account provides 2 Gb. It offers file synchronisation. Useful when
-    having to share very large files, or to make a backup. For linux,
-    the packages are available at
-    <https://www.dropbox.com/install?os=lnx>, or can be downloaded
-    through the package manager. (But remember there is also the in
-    house service [merci](https://edc.ulg.ac.be/merci)).
-
-<!-- -->
 
 -   [Tricider](https://tricider.com): a tool for brainstorming
     and votes. Submit one question and get ideas!
-
-<!-- -->
 
 -   [Impress](https://github.com/bartaz/impress.js/): a javascript tool
     for presentations à la Prezi, but needs editing of hml5/css pages.
