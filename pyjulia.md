@@ -1,7 +1,7 @@
 
 # Using pyjulia with Julia 0.6
 
-pyjulia allows to call Julia code from Python.
+[pyjulia](https://github.com/JuliaPy/pyjulia) allows to call Julia code from Python.
 First check that the correction version of Julia is in your `PATH`:
 
 ```bash
