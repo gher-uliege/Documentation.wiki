@@ -1,5 +1,5 @@
 
-# Using pyjulia with Julia 0.5
+# Using pyjulia with Julia 0.6
 
 pyjulia allows to call Julia code from Python.
 First check that the correction version of Julia is in your `PATH`:
@@ -20,7 +20,7 @@ python2 setup.py install --prefix $HOME/.local/
 Simple check:
 
 ```bash
-~/.julia/v0.5/Conda/deps/usr/bin/python2.7 -c "import julia; j = julia.Julia(); j.versioninfo(); print j.sind(90)"
+~/.julia/v0.6/Conda/deps/usr/bin/python2.7 -c "import julia; j = julia.Julia(); j.versioninfo(); print j.sind(90)"
 ```
 
 This command should return the following:
