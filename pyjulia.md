@@ -19,14 +19,18 @@ python2 setup.py install --prefix $HOME/.local/
 
 Simple check:
 
-/home/abarth/.julia/v0.5/Conda/deps/usr/bin/python2.7 -c "import julia; j = julia.Julia(); j.versioninfo(); print j.sind(90)"
+```bash
+~/.julia/v0.5/Conda/deps/usr/bin/python2.7 -c "import julia; j = julia.Julia(); j.versioninfo(); print j.sind(90)"
+```
 
+This command should return the following:
 
+```
 WARNING: redefining constant JULIA_HOME
 Julia Version: ...
 ...
 1.0
-
+```
 
 ## Troubleshooting
 
@@ -34,7 +38,9 @@ Julia Version: ...
 
 Just issuing 
 
+```bash
 /usr/bin/python -c "import julia; j = julia.Julia(); j.versioninfo(); print j.sind(90)" 
+```
 
 fails with
 
