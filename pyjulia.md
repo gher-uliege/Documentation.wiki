@@ -8,6 +8,12 @@ First check that the correction version of Julia is in your `PATH`:
 which julia
 ```
 
+Install PyCall
+
+```bash
+julia -e 'Pkg.add("PyCall")'
+```
+
 Install pyjulia
 
 ```bash
