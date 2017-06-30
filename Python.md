@@ -151,7 +151,7 @@ few basic examples:
 
 Example of output:
 
-```
+```bash
 aptoncd (0.1.98-bzr117-1.2)
 ...
 xhtml2pdf (0.0.6)
@@ -164,7 +164,7 @@ zope.interface (3.6.1)
 
 Example of output:
 
-```
+```bash
 aptoncd===0.1.98-bzr117-1.2
 ...
 zope.interface==3.6.1
@@ -231,12 +231,14 @@ Bash
 ----
 
 Edit, then run in a shell:
-
-`python mycode.py`
+```bash
+python mycode.py
+```
 
 or if the *shebang* \#!/usr/bin/python is present at the 1st line
-
-`mycode.py`
+```bash
+mycode.py
+```
 
 Interactive python
 ------------------
@@ -285,12 +287,11 @@ pip install virtualenvwrapper
 
 -   Assign the variable WORKON\_HOME, PROJECT\_HOME and source
     virtualenvwrapper.sh
-```
+```bash
 export WORKON_HOME=/home/ctroupin/Software/Python/Envs
 export PROJECT_HOME=/home/ctroupin/Projects/Python
 source /usr/local/bin/virtualenvwrapper.sh
 ```
-
 These 3 lines can be added in the *.bashrc* file.
 
 ### Removal
@@ -335,9 +336,10 @@ plots:\
 
 To find its location:
 
-`import matplotlib`\
-`matplotlib.matplotlib_fname()`
-
+```python
+import matplotlib
+`matplotlib.matplotlib_fname()
+```
 If you work with a virtual environment, there is an additional file
 located in
 
@@ -359,9 +361,10 @@ Install QT4 with python 3
 
 Error message:
 
-`...`\
-`from PyQt4 import QtCore, QtGui`\
-`ModuleNotFoundError: No module named 'PyQt4'`
+```bash
+...
+from PyQt4 import QtCore, QtGui
+ModuleNotFoundError: No module named 'PyQt4'
 
 Follow instructions from:\
 <http://stackoverflow.com/questions/7942887/how-to-configure-pyqt4-for-python-3-in-ubuntu>
