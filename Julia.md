@@ -101,6 +101,10 @@ julia> using IJulia
 julia> notebook()
 ```
 
+### Without installing
+
+Try https://www.juliabox.com/, to run Julia from your browser.
+
 To use divand
 -------------
 
