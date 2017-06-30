@@ -60,16 +60,16 @@ python -m bash_kernel.install
 
 ### Julia
 
-In julia, type:
+In a julia session, type:
 
 ```julia
 julia> Pkg.add("IJulia")
 ```
-
 then open a notebook:
-
-`jupyter-notebook`
-
+```bash
+jupyter-notebook
+```
+If you need to install different versions of julia (e.g., 0.5.1 and 0.6.0) in the notebook, simply run the previous command in different julia session.
 and select the Julia Kernel.
 
 ### R
