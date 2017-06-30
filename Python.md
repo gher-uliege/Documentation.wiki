@@ -338,7 +338,7 @@ To find its location:
 
 ```python
 import matplotlib
-`matplotlib.matplotlib_fname()
+matplotlib.matplotlib_fname()
 ```
 If you work with a virtual environment, there is an additional file
 located in
