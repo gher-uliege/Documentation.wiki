@@ -14,11 +14,11 @@ Then via
 
 ` Pkg.add("IJulia") `
 
-etc in Julia add
+etc in Julia add (via for example Pkg.add("Plots"))
 
 ` IJulia, Plots, Interpolations, PyPlot`
 
-### From source
+### From source (only if you do not want the precompiled version mentioned above
 
 ```bash
 git clone git@github.com:JuliaLang/julia.git
