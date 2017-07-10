@@ -14,7 +14,7 @@ Then via
 
 ` Pkg.add("IJulia") `
 
-etc in Julia add (via for example Pkg.add("Plots"))
+etc in Julia add, via for example Pkg.add("Plots")
 
 ` IJulia, Plots, Interpolations, PyPlot`
 
@@ -52,6 +52,13 @@ Pkg.installed()
 ```julia
 Pkg.add(NewPackageName)
 ```
+
+- Updating Julia itself (not a package):
+
+```download binaries and install as usual in your OS.
+Run in JULIA (not IJulia of Jupyter): Pkg.build("IJulia") or  Pkg.add("IJulia")
+
+Then in IJulia Pkg.update()
 
 -   Install from github:
 
