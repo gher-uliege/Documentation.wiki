@@ -102,6 +102,20 @@ list.
 **Source:**
 <http://stackoverflow.com/questions/37891550/jupyter-notebook-running-kernel-in-different-env>
 
+### Python interface with Julia
+
+```bash
+cd ~/.julia/v0.6/Conda/deps/usr/bin
+pip install ipykernel
+python2.7 -m ipykernel install --user --name 'pythonjulia' --display-name "python-julia"
+```
+The last command should return
+```bash
+Installed kernelspec pythonjulia in /home/ctroupin/.local/share/jupyter/kernels/pythonjulia
+```
+and the new kernel is available when you open a notebook.
+
+
 Export notebooks
 ----------------
 
