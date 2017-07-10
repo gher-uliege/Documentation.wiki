@@ -59,6 +59,7 @@ Pkg.add(NewPackageName)
 Run in JULIA (not IJulia of Jupyter): Pkg.build("IJulia") or  Pkg.add("IJulia")
 
 Then in IJulia Pkg.update()
+```
 
 -   Install from github:
 
