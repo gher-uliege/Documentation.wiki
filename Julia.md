@@ -68,10 +68,16 @@ Pkg.clone(URL);
 Pkg.build(PackageName);
 ```
 
--   Get the latest versions of your packages:
+-   Get the latest versions of your packages (or a single package):
 
 ```julia
 Pkg.update()
+Pkg.update("package_name")
+```
+
+-   If you're working with different branches on github and you want to use a given branch:
+```julia
+Pkg.checkout("package_name","branch_name")
 ```
 
 Running Julia
