@@ -42,10 +42,10 @@ Julia Version: ...
 
 ### Dynamic module not initialized properly
 
-Just issuing 
+Just issuing
 
 ```bash
-/usr/bin/python -c "import julia; j = julia.Julia(); j.versioninfo(); print j.sind(90)" 
+/usr/bin/python -c "import julia; j = julia.Julia(); j.versioninfo(); print j.sind(90)"
 ```
 
 fails with
@@ -58,6 +58,9 @@ SystemError('dynamic module not initialized properly',)
 
 The work-around is to use the python interpreter from miniconda.
 
+```bash
+python -m unittest discover
+```
 
 ### C++ run-time library error
 
@@ -81,6 +84,17 @@ On some systems, python crashes on `j = julia.Julia()` (https://github.com/Julia
 
 ```julia
 Pkg.build("PyCall")
+```
+
+### dynamic module not initialized properly
+
+Maybe the version of julia has changed since pyjulia was installed the last time.
+Recompile pyjulia with the correction version of julia.
+
+```
+  File "/home/abarth/.julia/v0.6/Conda/deps/usr/lib/python2.7/re.py", line 108, in <module>
+    import _locale
+SystemError: dynamic module not initialized properly
 ```
 
 <!--  LocalWords:  pyjulia julia cd py versioninfo sind InitError LD

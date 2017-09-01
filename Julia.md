@@ -148,6 +148,11 @@ General documentation for the packages:
 -   [netCDF](https://github.com/JuliaGeo/NetCDF.jl)
 
 
+Testing
+-------
+
+Addition information on [testing julia code](Julia-Testing).
+
 Troubleshooting
 ---------------
 
