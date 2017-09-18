@@ -135,10 +135,20 @@ Output: HTML slideshow
 
 -   In a terminal, type
 
-`ipython nbconvert your_slides.ipynb --to slides --post serve`
+```bash
+jupyter nbconvert your_slides.ipynb --to slides --post serve
+```
+
+-   It will open a web-server on port 8000 and your web-browser with the slides. If the port is already used, you can specify an alternative port.
+
+```bash
+jupyter nbconvert your_slides.ipynb --to slides --ServePostProcessor.port=8001 --post serve
+```
+
 
 **Source:**
-<http://www.damian.oquanta.info/posts/make-your-slides-with-ipython.html>
+* <http://www.damian.oquanta.info/posts/make-your-slides-with-ipython.html>
+* https://github.com/jupyter/nbconvert/issues/102
 
 Configuration
 -------------
@@ -168,3 +178,14 @@ ${HOME}/.julia/v0.5/Conda/deps/usr/lib/python2.7/site-packages/ipykernel/pylab/c
 Source:
 <http://stackoverflow.com/questions/42656668/matplotlibrc-rcparams-modified-for-jupyter-inline-plots>
 
+
+<!--  LocalWords:  Jupyter wikilink jupyter sudo Matlab julia IJulia
+ -->
+<!--  LocalWords:  repr IRdisplay pbdZMQ devtools uuid IRkernel env
+ -->
+<!--  LocalWords:  virtualenv workon ipykernel cd pythonjulia ipynb
+ -->
+<!--  LocalWords:  kernelspec slideshow nbconvert ServePostProcessor
+ -->
+<!--  LocalWords:  matplotlib matplotlibrc config py
+ -->
