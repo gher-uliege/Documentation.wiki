@@ -1,28 +1,35 @@
 
 
 * Install MSYS2 from http://www.msys2.org/
-* Update repositories
+* Once MSYS2 is installed, it will open a shell. Update repositories with:
 
 ```bash
 pacman -Syu
 
 ```
 
+To search of a package called e.g. gfortran use:
 
+```bash
+pacman -Ss gfortran
 ```
- pacman -Ss gfortran
 
-```
+Install compilers
 
-
-``` pacman -S git
-pacman -S mingw64/mingw-w64-x86_64-netcdf
+```bash
 pacman -S mingw64/mingw-w64-x86_64-gcc-fortran mingw64/mingw-w64-x86_64-gcc
+```
+
+Install some libraries. NetCDF and HDF5 depend on `szip` but this dependency seems to be not explicit.
+
+```bash
+pacman -S git
+pacman -S mingw64/mingw-w64-x86_64-netcdf
+pacman -S mingw64/mingw-w64-x86_64-szip
 pacman -S mingw64/mingw-w64-x86_64-lapack mingw64/mingw-w64-x86_64-blas
 pacman -S mingw64/mingw-w64-x86_64-arpack
 pacman -S msys/tar
 pacman -S msys/colordiff
-
 ```
 
 In a directory without a space (otherwise installation will fail)
@@ -34,6 +41,37 @@ tar -zxvf netcdf-fortran-4.4.4.tar.gz
 cd netcdf-fortran-4.4.4
 ./configure
 ```
+
+## DINEOF 
+
+Get the code:
+
+```bash
+git clone https://github.com/aida-alvera/DINEOF.git
+cd DINEOF/
+cd Compilers/
+cp mingw-gfortran.mk Windows_NT-gfortran.mk
+cd ..
+```
+Compile:
+
+```bash
+make STATIC=on LIBS="-L/usr/lib -llapack -larpack -lopenblas -lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lz -lszip"
+```
+
+
+
+```
+C:/msys64/usr/lib/libnetcdff.a(nf_nc4.o): In function `nf_create_par_':
+C:\msys64\home\Alexander Barth\netcdf-fortran-4.4.4\fortran/nf_nc4.f90:61: undefined reference to `nc_create_par_fortran'
+C:/msys64/usr/lib/libnetcdff.a(nf_nc4.o): In function `nf_open_par_':
+C:\msys64\home\Alexander Barth\netcdf-fortran-4.4.4\fortran/nf_nc4.f90:94: undefined reference to `nc_open_par_fortran'
+C:/msys64/usr/lib/libnetcdff.a(nf_nc4.o): In function `nf_var_par_access_':
+C:\msys64\home\Alexander Barth\netcdf-fortran-4.4.4\fortran/nf_nc4.f90:121: undefined reference to `nc_var_par_access'
+collect2.exe: error: ld returned 1 exit status
+make: *** [Makefile:78: dineof] Error 1
+```
+
 Still outstanding issue:
 https://github.com/Unidata/netcdf-c/issues/554
 
