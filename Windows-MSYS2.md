@@ -49,14 +49,11 @@ Get the code:
 ```bash
 git clone https://github.com/aida-alvera/DINEOF.git
 cd DINEOF/
-cd Compilers/
-cp mingw-gfortran.mk Windows_NT-gfortran.mk
-cd ..
 ```
 Compile:
 
 ```bash
-make STATIC=on LIBS="-L/usr/lib -llapack -larpack -lopenblas -lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lz -lszip"
+make OS=mingw SSTATIC=on LIBS="-L/usr/lib -llapack -larpack -lopenblas -lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lz -lszip"
 ```
 
 ```
