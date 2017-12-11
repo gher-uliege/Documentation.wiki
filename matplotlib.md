@@ -26,11 +26,13 @@ Traceback (most recent call last):
     __import__(name)
 ImportError: No module named 'tkinter'
 >>> 
+```
 
 # TK
 
 With root privileges:
-```
+
+```bash
 sudo yum install python34-tkinter
 ```
 Without root: ?
