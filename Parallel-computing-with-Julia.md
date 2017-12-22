@@ -3,6 +3,7 @@
 
 # Shared Memory parallel computing (aka OpenMP-style) with SLURM 
 
+
 ```bash
 #!/bin/bash
 #SBATCH --job-name=julia
@@ -52,5 +53,15 @@ sbatch --time=00:10:00  --cpus-per-task=6 --mem-per-cpu=1000 ~/bin/submit_julia_
 
 https://github.com/JuliaParallel/MPI.jl
 
+# Troubleshooting
+
+## Timed out 
+```
+ERROR: Timed out waiting to read host:port string from worker.
+```
+
+It might be necessary to the variable
+[`JULIA_WORKER_TIMEOUT`](https://docs.julialang.org/en/stable/manual/environment-variables/#JULIA_WORKER_TIMEOUT-1)
+This is the case on vega.
 
 
