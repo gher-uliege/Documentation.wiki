@@ -9,7 +9,7 @@ Note: this is a test site and it is rebooted during developments.
 * Click on the settings icon and select "Personal".
 * Under Security, create new app-username and app-password. Keep these credentials as the password will be shown only once.
 * Go to https://hub-test.oceanbrowser.net/hub/login
-* Login with your app-username and app-password
+* Login with your app-username and app-password from B2DROP (not your email address or B2ACCESS password)
 * Click on "New" (on the right) and select Julia 0.6
 * As test, paste the following
 
