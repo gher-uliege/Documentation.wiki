@@ -14,7 +14,7 @@ Note: this is a test site and it is rebooted during developments.
 * As test, paste the following
 
 ```
-include("/home/jovyan/.julia/v0.6/divand/examples/divand_simple_example.jl")
+include("/home/jovyan/.julia/v0.6/DIVAnd/examples/divand_simple_example.jl")
 ```
 
 * Hit Control-Enter to execute
