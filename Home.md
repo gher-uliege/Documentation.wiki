@@ -26,8 +26,6 @@ Welcome to the GHER documentation wiki!
 
 -   [Octave-netcdf](Octave-netcdf "wikilink"), a NetCDF interface for
     Octave
--   [loadgrib, a GRIB decoder for
-    Octave](loadgrib,_a_GRIB_decoder_for_Octave "wikilink")
 -   optiminterp, [Optimal interpolation Fortran module with Octave
     interface](Optimal_interpolation_Fortran_module_with_Octave_interface "wikilink")
 -   [Filtering inertia-gravity](Filtering_inertia-gravity "wikilink")
