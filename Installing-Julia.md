@@ -15,7 +15,7 @@
 If you need to report an issue, please include the following information:
 
 * Operating system and its version (e.g. Windows 10, Ubuntu 20.04)
-* Copy and paste the error message text (avoid screenshots if you can)
+* Copy and paste the error message text (avoid screenshots if you can; this makes searching the error message much simpler)
 * Steps done so far that led to the error
 * Do you have Anaconda installed? If yes, is anaconda activated by default?
 * The content of the environment variable `PATH` 
