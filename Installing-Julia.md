@@ -2,7 +2,7 @@
 
 * If you have a problem installing Julia, consult the page https://julialang.org/downloads/platform/  (note that on windows, I do not recommend modifying the PATH environment variable)
 
-# Potential issues with julia's package manager
+# Potential issues
 
 * The package manager can take some time, be patient. Only interrupt the package manager if you see no new screen output after say 30 minutes.
 * The package manager keeps a list of available software. If the list is incomplete or corrupted, then delete the folder `/home/username/.julia` or `c:\Users\username\.julia` (where  `username` is your username) (see https://discourse.julialang.org/t/registry-toml-missing/24152)
