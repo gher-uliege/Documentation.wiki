@@ -7,7 +7,7 @@
 * The package manager can take some time, be patient. Only interrupt the package manager if you see no new screen output after say 30 minutes.
 * The package manager keeps a list of available software. If the list is incomplete or corrupted, then delete the folder `/home/username/.julia` or `c:\Users\username\.julia` (where  `username` is your username) (see https://discourse.julialang.org/t/registry-toml-missing/24152)
     * For Macs, view hidden files with Command+Shift+Dot in Finder (https://setapp.com/how-to/show-hidden-files-on-mac).
-    * Open "Windows Explorer", go to "This PC" and navigate to `c:\Users\username\`
+    * Open the ["File Explorer"](https://en.wikipedia.org/wiki/File_Explorer), go to "This PC" and navigate to `c:\Users\username\`
 * On Windows the antivirus software can significantly slow down or interfere with the installation (of julia or its packages). It might be necessary to disable it temporarily. 
 * If you have a previous anaconda installation, make sure that its installation directory is not in your `PATH` environment variable.
 * On Windows, if the notebook interface does not appear in a web browser, look for a dialog asking you which browser to use (with the question "How do you want to open this file?" It is preferable to choose Firefox, Google Chrome or Chromium rather than Internet Explorer/Edge).
