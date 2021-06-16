@@ -30,7 +30,7 @@ Figures
 -   All axis should have **labels** (including units) for the x- and
     y-axis.
 -   Figures should have **legends** (including units).
--   Labels should be large enough to be read on a A4 paper. 
+-   Labels should be large enough to be read on a A4 paper.  For PyPlot in Julia:
 
 ```julia
 using PyPlot
