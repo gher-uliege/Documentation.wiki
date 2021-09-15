@@ -86,5 +86,9 @@ ds["v1"][0,0,0]
 Unfortunately, the precise type information of attributes is lost. E.g. floating point attributes are returned as integers if they have no factional part.
 
 More information at:
-https://www.unidata.ucar.edu/blogs/developer/entry/overview-of-zarr-support-in
+
+* https://www.unidata.ucar.edu/blogs/developer/entry/overview-of-zarr-support-in
+* https://github.com/zarr-developers/zarr-specs/issues/73
+* https://github.com/zarr-developers/zarr-specs/issues/41
+
 
