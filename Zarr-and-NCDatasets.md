@@ -65,7 +65,7 @@ KeyError: 'Zarr object is missing the attribute `_ARRAY_DIMENSIONS`, which is re
 ```
 
 
-In order to make an Xarray incompatible, Zarr object one needs to use the option `xarray`:
+In order to make an Xarray-compatible Zarr object one needs to use the option `xarray`:
 
 ```
  ~/opt/netcdf-4.8.1/bin/nccopy ~/dataset.nc 'file:///tmp/test5#mode=file,xarray'
