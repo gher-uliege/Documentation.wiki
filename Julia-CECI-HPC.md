@@ -1,0 +1,123 @@
+# Loading Julia:
+
+After loading the module, julia will be available:
+
+```bash
+module load Julia/1.6.1-linux-x86_64
+```
+Check the latest installed version with `module spider julia`.
+
+
+# Julia with Revise.jl
+
+
+`Revise.jl` allows to automatically reload module and files with functions you are editing. Since the home directory is on a network file system, it is necessary to set the [`JULIA_REVISE_POLL`](https://timholy.github.io/Revise.jl/v3.1/config/#Polling-and-NFS-mounted-code-directories:-JULIA_REVISE_POLL-1)  environment variable.
+  
+```bash
+export JULIA_REVISE_POLL=1
+```
+
+# Julia with Python and matplotlib
+
+Julia can call Python function using the `PyCall.jl` package.
+In particular, one can use `matplotlib` for plotting using `PyPlot.jl`. Here is an example for using the graphical back-end `TkAgg`. 
+ 
+```bash
+module load releases/2021a matplotlib/3.4.2-foss-2021a Tkinter/3.9.5-GCCcore-10.3.0
+export MPLBACKEND=TkAgg
+export PYTHON=$(which python) # sets the path to the full python interpreter for the installation of PyCall
+```
+Julia
+
+```julia
+using Pkg
+Pkg.add(["PyCall","PyPlot"])
+```
+
+Testing:
+
+```julia
+using PyCall
+using PyPlot
+# should use packages from easybuild
+@show PyCall.libpython;
+@show PyPlot.matplotlib;
+plot(1:10) # should show a plot in a new window
+```
+
+# Parallel computing with Julia
+
+## Multithreading
+
+Multithreading is equivalent to OpenMP-style programming. 
+
+```bash
+srun --cpus-per-task=4 --mem-per-cpu=1000  --time=1:00:00 --pty julia --threads=4
+```
+
+The `--cpus-per-task` should match the `--threads`. In a submission script, this can automatically be achieved by using `$SLURM_CPUS_PER_TASK`:
+
+```bash
+export JULIA_NUM_THREADS="$SLURM_CPUS_PER_TASK"
+```
+
+Test julia script:
+```julia
+@show Threads.nthreads() # should match $SLURM_CPUS_PER_TASK
+Threads.@threads for i = 1:8
+   println("Hello from $(Threads.threadid())")
+end
+```
+
+## Multiprocessing
+
+Multiprocessing is equivalent to distributed MPI-style programming. One should use the [ClusterManagers.jl](https://github.com/JuliaParallel/ClusterManagers.jl) which integrates nicely with SLURM:
+
+```bash
+srun --cpus-per-task=1 --ntasks=4 --mem-per-cpu=1000  --time=1:00:00 --pty julia
+```
+
+```julia
+using Distributed
+using ClusterManagers
+addprocs(SlurmManager(parse(Int,ENV["SLURM_NTASKS"])))
+for i in workers()
+   host, pid = fetch(@spawnat i (gethostname(), getpid()))
+   println("Hello from $host (pid=$pid)")
+end
+```
+A typical output would be:
+
+```
+Hello from nic5-w007 (pid=184570)
+Hello from nic5-w010 (pid=1495291)
+Hello from nic5-w010 (pid=1495292)
+Hello from nic5-w010 (pid=1495293)
+```
+
+> **_NOTE:_** `addprocs` will setup a connection between all workers (which can be very slow if there are many workers).
+With the parameter`topology = :master_worker`, only the driver process, i.e. pid 1 connects to the workers. The workers do not connect to each other. See `?addprocs` for more information.
+
+### MPI
+
+https://juliaparallel.github.io/MPI.jl/stable/configuration/
+
+```bash
+export JULIA_MPI_PATH="$EBROOTOPENMPI"
+export JULIA_MPI_BINARY=system
+export JULIA_MPIEXEC=srun
+```
+(untested)
+
+# Issues
+
+The following error is without consequences and can be safely ignored.
+```
+┌ Error: curl_easy_setopt: 48
+└ @ Downloads.Curl /buildworker/worker/package_linux64/build/usr/share/julia/stdlib/v1.6/Downloads/src/Curl/utils.jl:36
+```
+
+
+# Help
+
+For help and question contact the friendly folks at https://discourse.julialang.org/.
