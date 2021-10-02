@@ -107,7 +107,28 @@ export JULIA_MPI_PATH="$EBROOTOPENMPI"
 export JULIA_MPI_BINARY=system
 export JULIA_MPIEXEC=srun
 ```
-(untested)
+
+```julia
+using Pkg
+Pkg.add("MPI")
+Pkg.build("MPI"; verbose=true)
+```
+
+Output should be similar to:
+
+```bash
+    Building MPI → `~/.julia/scratchspaces/44cfe95a-1eb2-52ea-b672-e2afdf69b78f/e4549a5ced642a73bd8ba2dd1d3b1d30b3530d94/build.log`
+[ Info: using system MPI                             ]  0/1
+┌ Info: Using implementation
+│   libmpi = "/opt/cecisw/arch/easybuild/2020a/software/OpenMPI/4.0.5-GCC-9.3.0/lib/libmpi"
+│   mpiexec_cmd = `srun`
+└   MPI_LIBRARY_VERSION_STRING = "Open MPI v4.0.5, package: Open MPI soft@nic5-login1 Distribution, ident: 4.0.5, repo rev: v4.0.5, Aug 26, 2020\0"
+┌ Info: MPI implementation detected
+│   impl = OpenMPI::MPIImpl = 2
+│   version = v"4.0.5"
+└   abi = "OpenMPI"
+```
+
 
 # Issues
 
