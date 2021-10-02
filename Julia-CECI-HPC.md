@@ -101,13 +101,18 @@ With the parameter`topology = :master_worker`, only the driver process, i.e. pid
 ### MPI
 
 #### Installation
-https://juliaparallel.github.io/MPI.jl/stable/configuration/
+
+Before starting Julia set the following commands (for more information visit
+https://juliaparallel.github.io/MPI.jl/stable/configuration/).
+
 
 ```bash
+module load OpenMPI
 export JULIA_MPI_PATH="$EBROOTOPENMPI"
 export JULIA_MPI_BINARY=system
 export JULIA_MPIEXEC=srun
 ```
+Then start julia and install the julia MPI package:
 
 ```julia
 using Pkg
