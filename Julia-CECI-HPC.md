@@ -149,7 +149,7 @@ mpirun julia "$@"
 Julia script `hello.jl`:
 
 ```julia
-sing MPI                                                                                                                                                             
+using MPI                                                                                                                                                             
 MPI.Init()                                                                                                                                                            
                                                                                                                                                                       
 comm = MPI.COMM_WORLD                                                                                                                                                 
