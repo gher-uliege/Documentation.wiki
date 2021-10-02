@@ -100,6 +100,7 @@ With the parameter`topology = :master_worker`, only the driver process, i.e. pid
 
 ### MPI
 
+#### Installation
 https://juliaparallel.github.io/MPI.jl/stable/configuration/
 
 ```bash
@@ -128,7 +129,43 @@ Output should be similar to:
 │   version = v"4.0.5"
 └   abi = "OpenMPI"
 ```
+#### Test script
 
+File `submit_julia_mpi.sh`:
+
+```bash
+#!/bin/bash                                                                                                                                                                                                                                                                                                      
+module load Julia/1.6.1-linux-x86_64                                                                                                                                  
+module load OpenMPI/4.0.5-GCC-9.3.0                                                                                                                                   
+# note: srun fails here on nic5
+mpirun julia "$@"
+```
+
+Julia script `hello.jl`:
+
+```julia
+sing MPI                                                                                                                                                             
+MPI.Init()                                                                                                                                                            
+                                                                                                                                                                      
+comm = MPI.COMM_WORLD                                                                                                                                                 
+print("Hello world, I am rank $(MPI.Comm_rank(comm)) of $(MPI.Comm_size(comm))\n")                                                                                    
+MPI.Barrier(comm)     
+```
+
+Run as:
+
+```bash
+sbatch --ntasks=4 --time=1:00:00 --mem-per-cpu=1000 submit_julia_mpi.sh hello.jl
+```
+
+Expected output:
+
+```
+Hello world, I am rank 3 of 4
+Hello world, I am rank 2 of 4
+Hello world, I am rank 0 of 4
+Hello world, I am rank 1 of 4
+```
 
 # Issues
 
