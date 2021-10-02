@@ -71,7 +71,7 @@ end
 
 ## Multiprocessing
 
-Multiprocessing is equivalent to distributed MPI-style programming. One should use the [ClusterManagers.jl](https://github.com/JuliaParallel/ClusterManagers.jl) which integrates nicely with SLURM:
+Multiprocessing is possible with the build-in module `Distributed`.  One should use the [ClusterManagers.jl](https://github.com/JuliaParallel/ClusterManagers.jl) which integrates nicely with SLURM:
 
 ```bash
 srun --cpus-per-task=1 --ntasks=4 --mem-per-cpu=1000  --time=1:00:00 --pty julia
@@ -99,6 +99,8 @@ Hello from nic5-w010 (pid=1495293)
 With the parameter`topology = :master_worker`, only the driver process, i.e. pid 1 connects to the workers. The workers do not connect to each other. See `?addprocs` for more information.
 
 ### MPI
+
+Multiprocessing using the system MPI libraries.
 
 #### Installation
 
