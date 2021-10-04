@@ -47,9 +47,12 @@ plot(1:10) # should show a plot in a new window
 
 # Parallel computing with Julia
 
+General information is available at:
+https://docs.julialang.org/en/v1/manual/distributed-computing/
+
 ## Multithreading
 
-Multithreading is equivalent to OpenMP-style programming. 
+Multithreading is equivalent to OpenMP-style programming. To start an interactive session with 4 threads one can use:
 
 ```bash
 srun --cpus-per-task=4 --mem-per-cpu=1000  --time=1:00:00 --pty julia --threads=4
@@ -71,10 +74,11 @@ end
 
 ## Multiprocessing
 
-Multiprocessing is possible with the build-in module `Distributed`.  One should use the [ClusterManagers.jl](https://github.com/JuliaParallel/ClusterManagers.jl) which integrates nicely with SLURM:
+Multiprocessing is possible with the build-in module `Distributed`. One can use the [ClusterManagers.jl](https://github.com/JuliaParallel/ClusterManagers.jl) which integrates nicely with SLURM. 
+To start an interactive session with 4 tasks/CPUs:
 
 ```bash
-srun --cpus-per-task=1 --ntasks=4 --mem-per-cpu=1000  --time=1:00:00 --pty julia
+srun --ntasks=4 --mem-per-cpu=1000  --time=1:00:00 --pty julia
 ```
 
 ```julia
@@ -186,3 +190,5 @@ The following error is without consequences and can be safely ignored.
 # Help
 
 For help and question contact the friendly folks at https://discourse.julialang.org/.
+If you get an error, please make sure to read the documentation of the relevant package.
+
