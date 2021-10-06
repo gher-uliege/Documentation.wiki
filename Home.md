@@ -43,9 +43,9 @@ is a neural network to reconstruct missing data in satellite observations.
 
 ### Julia
 
-- [Julia](Short guide on Julia "wikilink")
-- [Julia-CECI-HPC](Julia on CECI-HPC clusters "wikilink")
-- [Julia-Testing](Testing of Julia code "wikilink")
+- [Short guide on Julia](Julia "wikilink")
+- [Julia on CECI-HPC clusters](Julia-CECI-HPC "wikilink")
+- [Testing of Julia code](Julia-Testing "wikilink")
 
 ### Python
 
