@@ -1,8 +1,11 @@
 # Julia
 
-* [Julia](Julia "wikilink")
+* [Installing Julia](Installing-Julia "wikilink")
 * [Julia-CECI-HPC](Julia-CECI-HPC "wikilink")
  
 # Python
 
-# R
+# Other
+
+* [R](R "wikilink")
+
