@@ -24,10 +24,6 @@ make
 -   You need to have a recent version of [cmake](https://cmake.org/download/).
 
 
-## HPC
-
-[Julia-CECI-HPC](Julia-CECI-HPC "wikilink")
-
 
 ### Package management
 

@@ -20,6 +20,12 @@ is a neural network to reconstruct missing data in satellite observations.
     dynamically constrained ensemble perturbation for ensemble forecasts
     and data assimilation.
 
+### Julia
+
+- [Julia](Short guide on Julia "wikilink")
+- [Julia-CECI-HPC](Julia on CECI-HPC clusters "wikilink")
+- [Julia-Testing](Testing of Julia code "wikilink")
+
 ### Octave/Matlab toolboxes
 
 -   [Octave-netcdf](Octave-netcdf "wikilink"), a NetCDF interface for
