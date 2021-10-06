@@ -4,9 +4,7 @@ Source code: <https://github.com/JuliaLang/julia>
 Installation
 ------------
 
-## Julia
-
-Julia: <http://julialang.org/downloads/>
+Julia is available at <http://julialang.org/downloads/>
 
 * [Installing Julia](Installing-Julia "wikilink")
 
@@ -30,22 +28,10 @@ make
 
 [Julia-CECI-HPC](Julia-CECI-HPC "wikilink")
 
-## Packages
-
-Then via
-
-``` julia
-using Pkg
-Pkg.add("IJulia")
-```
-
-etc in Julia add, via for example Pkg.add("Plots")
-
-` IJulia, Plots, Interpolations, PyPlot`
-
-
 
 ### Package management
+
+A complete guide is available at https://pkgdocs.julialang.org/v1/managing-packages/:
 
 -   Summary of the packages installed:
 
@@ -59,14 +45,6 @@ Pkg.status()
 ```julia
 using Pkg
 Pkg.add("NewPackageName")
-```
-
-- Updating Julia itself (not a package):
-
-```download binaries and install as usual in your OS.
-Run in JULIA (not IJulia of Jupyter): Pkg.build("IJulia") or  Pkg.add("IJulia")
-
-Then in IJulia Pkg.update()
 ```
 
 -   Install from github:
@@ -122,9 +100,24 @@ julia> using IJulia
 julia> notebook()
 ```
 
-### Without installing
+# Updating Julia
 
-Try https://www.juliabox.com/, to run Julia from your browser.
+* download binaries and install as usual in your OS.
+* Run in Julia (not IJulia of Jupyter)
+
+``` julia
+using Pkg
+Pkg.build("IJulia") # patch version upgrade, e.g. 1.6.0 -> 1.6.1
+Pkg.add("IJulia") # minor version upgrade, e.g. 1.6.3 -> 1.7.0
+```
+
+Then in IJulia or Julia:
+
+``` julia
+using Pkg
+Pkg.update()
+```
+
 
 To use DIVAnd
 -------------
@@ -154,7 +147,10 @@ General documentation for the packages:
 -   [logging](https://github.com/kmsquire/Logging.jl)
 -   [netCDF](https://github.com/JuliaGeo/NetCDF.jl)
 -   [NCDatasets](https://github.com/Alexander-Barth/NCDatasets.jl)
-
+-   IJulia
+-   PyPlot
+-   Plots
+-   Interpolations
 
 Testing
 -------
