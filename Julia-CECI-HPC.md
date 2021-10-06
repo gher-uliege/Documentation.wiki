@@ -180,11 +180,25 @@ Hello world, I am rank 1 of 4
 
 # Issues
 
+
+## curl_easy_setopt: 48
+
 The following error is without consequences and can be safely ignored.
 ```
 ┌ Error: curl_easy_setopt: 48
 └ @ Downloads.Curl /buildworker/worker/package_linux64/build/usr/share/julia/stdlib/v1.6/Downloads/src/Curl/utils.jl:36
 ```
+
+
+## Timed out
+
+```
+ERROR: Timed out waiting to read host:port string from worker.
+```
+
+It might be necessary to the variable
+[`JULIA_WORKER_TIMEOUT`](https://docs.julialang.org/en/stable/manual/environment-variables/#JULIA_WORKER_TIMEOUT-1)
+This is the case on vega.
 
 
 # Help
