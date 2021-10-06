@@ -20,14 +20,24 @@ is a neural network to reconstruct missing data in satellite observations.
     dynamically constrained ensemble perturbation for ensemble forecasts
     and data assimilation.
 
-### Julia
+### Programming
+
+#### Julia
 
 - [Julia](Short guide on Julia "wikilink")
 - [Julia-CECI-HPC](Julia on CECI-HPC clusters "wikilink")
 - [Julia-Testing](Testing of Julia code "wikilink")
 
-### Octave/Matlab toolboxes
+#### Python
 
+-   [Python](Python "wikilink"): an object-oriented,
+    multi-purpose language.
+- [matplotlib](matplotlib  "wikilink")
+
+#### Octave/Matlab
+
+-   [Octave](Octave "wikilink"): high-level interpreted language for
+    scientific computing.
 -   [Octave-netcdf](Octave-netcdf "wikilink"), a NetCDF interface for
     Octave
 -   optiminterp, [Optimal interpolation Fortran module with Octave
@@ -35,33 +45,26 @@ is a neural network to reconstruct missing data in satellite observations.
 -   [Filtering inertia-gravity](Filtering_inertia-gravity "wikilink")
     waves from the initial conditions of the linear shallow water
     equations
+-   [Matlab/Octave scripts](Matlab/Octave_scripts "wikilink"):
+    read/write GHER format + commands for figures.
 
-### Models
+#### Others
+
+-   [JavaScript](JavaScript "wikilink"): dynamic programming language.
+-   [R](R "wikilink"): statistical computing and graphic.
+-   [Tcl/Tk](Tcl/Tk "wikilink"): a scripting language for GUIs
+    (among others).
+
+### Ocean Models
 
 -   [GHER3D](GHER3D "wikilink") Three dimensional primitive equation
     model
 
-### Misc
-
--   [Matlab/Octave scripts](Matlab/Octave_scripts "wikilink"):
-    read/write GHER format + commands for figures.
 
 ## Other software tools
 
 Another set of tools useful in oceanography and numerical modeling.
 
-### Programming languages
-
--   [Octave](Octave "wikilink"): high-level interpreted language for
-    scientific computing.
--   [Python](Python "wikilink"): an object-oriented,
-    multi-purpose language.
--   [Julia](Julia "wikilink"): a language for technical computing
-    (under construction).
--   [JavaScript](JavaScript "wikilink"): dynamic programming language.
--   [R](R "wikilink"): statistical computing and graphic.
--   [Tcl/Tk](Tcl/Tk "wikilink"): a scripting language for GUIs
-    (among others).
 
 ### Version control systems
 
@@ -132,8 +135,12 @@ snapshot tool)
     standard configurations. Install on your machine if you want to be
     able to make presentations off-line. If you want formulas font to
     herit styles, use something like
-    <script type="text/javascript" src="MathJax/MathJax.js?config=TeX-AMS-MML_HTMLorMML.js">
+
+``` html
+<script type="text/javascript" src="MathJax/MathJax.js?config=TeX-AMS-MML_HTMLorMML.js">
     </script>
+```
+
 
 
 
