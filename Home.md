@@ -4,15 +4,13 @@ Welcome to the GHER documentation wiki!
 
 ### Interpolation
 
--   [DINEOF](http://modb.oce.ulg.ac.be/mediawiki/index.php/DINEOF) (Data Interpolating Empirical Orthogonal
+-   [DINEOF](https://github.com/aida-alvera/DINEOF) (Data Interpolating Empirical Orthogonal
     Functions): a tool for removing missing data in geophysical data
     sets
 -   [DIVA](https://github.com/gher-ulg/DIVA) (Data-Interpolating Variational Analysis): a
     spatial interpolation software
--   [Diva on web](http://modb.oce.ulg.ac.be/mediawiki/index.php/Diva_on_web) Diva's web-interface
--   [OceanBrowser](http://modb.oce.ulg.ac.be/mediawiki/index.php/OceanBrowser) A web-interface for
-    visualizing [NetCDF](http://www.unidata.ucar.edu/software/netcdf/)
-    files
+-   [DINCAE](https://github.com/gher-ulg/DINCAE.jl) DINCAE (Data-Interpolating Convolutional Auto-Encoder)
+is a neural network to reconstruct missing data in satellite observations.
 
 ### Data assimilation
 
@@ -80,9 +78,6 @@ Another set of tools useful in oceanography and numerical modeling.
 
 -   [Linux tips](Linux_tips "wikilink"): useful commands for particular
     tasks in Linux
--   [Creation of
-    animations](http://modb.oce.ulg.ac.be/mediawiki/index.php/How_to_create_animation_%28Linux%29%3F):
-    creation of a movie using a series of images
 -   [Debugging in LINUX/UNIX](Debugging_in_LINUX/UNIX "wikilink")
 -   [Debugging in Matlab/Octave](Debugging_in_Matlab/Octave "wikilink")
 -   [Advanced Bash-Scripting Guide](http://tldp.org/LDP/abs/html/)
