@@ -20,24 +20,9 @@ is a neural network to reconstruct missing data in satellite observations.
     dynamically constrained ensemble perturbation for ensemble forecasts
     and data assimilation.
 
-### Programming
+### Toolboxes
 
-#### Julia
-
-- [Julia](Short guide on Julia "wikilink")
-- [Julia-CECI-HPC](Julia on CECI-HPC clusters "wikilink")
-- [Julia-Testing](Testing of Julia code "wikilink")
-
-#### Python
-
--   [Python](Python "wikilink"): an object-oriented,
-    multi-purpose language.
-- [matplotlib](matplotlib  "wikilink")
-
-#### Octave/Matlab
-
--   [Octave](Octave "wikilink"): high-level interpreted language for
-    scientific computing.
+-   Toolboxes and packages developped by the GHER are available at: https://github.com/gher-ulg/
 -   [Octave-netcdf](Octave-netcdf "wikilink"), a NetCDF interface for
     Octave
 -   optiminterp, [Optimal interpolation Fortran module with Octave
@@ -48,17 +33,35 @@ is a neural network to reconstruct missing data in satellite observations.
 -   [Matlab/Octave scripts](Matlab/Octave_scripts "wikilink"):
     read/write GHER format + commands for figures.
 
-#### Others
 
+### Ocean Model
+
+-   [GHER3D](GHER3D "wikilink") Three dimensional primitive equation
+    model
+
+## Programming resources
+
+### Julia
+
+- [Julia](Short guide on Julia "wikilink")
+- [Julia-CECI-HPC](Julia on CECI-HPC clusters "wikilink")
+- [Julia-Testing](Testing of Julia code "wikilink")
+
+### Python
+
+-   [Python](Python "wikilink"): an object-oriented,
+    multi-purpose language.
+-   [matplotlib](matplotlib  "wikilink")
+
+### Others
+
+-   [Octave](Octave "wikilink"): high-level interpreted language for
+    scientific computing.
 -   [JavaScript](JavaScript "wikilink"): dynamic programming language.
 -   [R](R "wikilink"): statistical computing and graphic.
 -   [Tcl/Tk](Tcl/Tk "wikilink"): a scripting language for GUIs
     (among others).
 
-### Ocean Models
-
--   [GHER3D](GHER3D "wikilink") Three dimensional primitive equation
-    model
 
 
 ## Other software tools
