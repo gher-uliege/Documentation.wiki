@@ -53,6 +53,21 @@ is a neural network to reconstruct missing data in satellite observations.
     multi-purpose language.
 -   [matplotlib](matplotlib  "wikilink")
 
+### Solvers 
+
+Solvers for Ax = b where A is symmetric and positive definite.
+
+Methods
+* (preconditioned) conjugate gradient
+* Cholesky decomposition
+* Multigrid method
+
+Software
+
+* [MUMPS](http://mumps.enseeiht.fr/)
+* SuiteSparse
+* PETSc
+ 
 ### Others
 
 -   [Octave](Octave "wikilink"): high-level interpreted language for
@@ -61,6 +76,7 @@ is a neural network to reconstruct missing data in satellite observations.
 -   [R](R "wikilink"): statistical computing and graphic.
 -   [Tcl/Tk](Tcl/Tk "wikilink"): a scripting language for GUIs
     (among others).
+
 
 
 
