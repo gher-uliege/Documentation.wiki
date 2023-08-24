@@ -97,4 +97,4 @@ Oral presentation
     On some projectors green is quite pale.
 -   Make sure that you stay withing the allotted time. It is often not possible to show all your results.
 -   Figures should have units and labels on their axes 
--   Numbering your slides makes it easier to ask question on specific slides
+-   Numbering your slides makes it easier to ask questions on specific slides
