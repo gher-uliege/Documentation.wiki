@@ -88,10 +88,11 @@ Oral presentation
 
 -   Clearly state your objectives and the problem/question that you are addressing
 -   Use sufficiently large fonts.
--   Check the readability of the text on a screen before the
+-   Check the readability of the text (including the text on figures and tables) on a screen before the
     presentation if possible.
 -   Check the size of the illustrations.
 -   Use well contrasted colors (e.g., black text on white background).
     On some projectors green is quite pale.
 -   Make sure that you stay withing the allotted time. It is often not possible to show all your results.
+-   Figures should have units and labels on their axes 
 -   Numbering your slides makes it easier to ask question on specific slides
