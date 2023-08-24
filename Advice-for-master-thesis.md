@@ -87,6 +87,7 @@ Oral presentation
 =================
 
 -   Clearly state your objectives and the problem/question that you are addressing
+-   Finish with your conclusions (which is not just a summary of the work done)
 -   Use sufficiently large fonts.
 -   Check the readability of the text (including the text on figures and tables) on a screen before the
     presentation if possible.
