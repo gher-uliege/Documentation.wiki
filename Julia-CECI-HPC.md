@@ -178,6 +178,22 @@ Hello world, I am rank 0 of 4
 Hello world, I am rank 1 of 4
 ```
 
+
+
+## CUDA
+
+Start a shell with on a node with a GPU:
+
+```bash
+srun --account=dincae --job-name=install --partition gpu --gres=gpu:1 --time=1:00:00  --mem-per-cpu=20000  --ntasks=1 --cpus-per-task=4 --pty bash -i
+```
+
+Then start a julia session and install the packages your need e.g. `]add CUDA cuDNN NCDatasets`.
+To make good use a GPU, one need to use [multiple threads](https://docs.julialang.org/en/v1/manual/multi-threading/) in julia by starting julia with e.g. `julia -t 4` for 4 threads.
+
+
+
+
 # Issues
 
 
@@ -199,20 +215,6 @@ ERROR: Timed out waiting to read host:port string from worker.
 It might be necessary to the variable
 [`JULIA_WORKER_TIMEOUT`](https://docs.julialang.org/en/stable/manual/environment-variables/#JULIA_WORKER_TIMEOUT-1)
 This is the case on vega.
-
-
-## CUDA
-
-Start a shell with on a node with a GPU:
-
-```bash
-srun --account=dincae --job-name=install --partition gpu --gres=gpu:1 --time=1:00:00  --mem-per-cpu=20000  --ntasks=1 --cpus-per-task=4 --pty bash -i
-```
-
-Then start a julia session and install the packages your need e.g. `]add CUDA cuDNN NCDatasets`.
-To make good use a GPU, one need to use [multiple threads](https://docs.julialang.org/en/v1/manual/multi-threading/) in julia by starting julia with e.g. `julia -t 4` for 4 threads.
-
-
 
 # Help
 
