@@ -23,13 +23,6 @@ is a neural network to reconstruct missing data in satellite observations.
 ### Toolboxes
 
 -   Toolboxes and packages developped by the GHER are available at: https://github.com/gher-ulg/
--   [Octave-netcdf](Octave-netcdf "wikilink"), a NetCDF interface for
-    Octave
--   optiminterp, [Optimal interpolation Fortran module with Octave
-    interface](Optimal_interpolation_Fortran_module_with_Octave_interface "wikilink")
--   [Filtering inertia-gravity](Filtering_inertia-gravity "wikilink")
-    waves from the initial conditions of the linear shallow water
-    equations
 -   [Matlab/Octave scripts](Matlab/Octave_scripts "wikilink"):
     read/write GHER format + commands for figures.
 
