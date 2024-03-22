@@ -90,3 +90,13 @@ using IJulia
 IJulia.notebook()
 ```
 Providing the information for all these points helps a lot to help a user.
+
+
+
+# Powershell on Windows
+
+Enable powershell scripting using in a PowerShell terminal:
+
+```
+Set-ExecutionPolicy RemoteSigned
+```
