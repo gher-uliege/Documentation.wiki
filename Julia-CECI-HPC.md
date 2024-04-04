@@ -216,6 +216,38 @@ It might be necessary to the variable
 [`JULIA_WORKER_TIMEOUT`](https://docs.julialang.org/en/stable/manual/environment-variables/#JULIA_WORKER_TIMEOUT-1)
 This is the case on vega.
 
+## Error: CUDA.jl could not find an appropriate CUDA runtime to use.
+
+```
+┌ Error: CUDA.jl could not find an appropriate CUDA runtime to use.
+│ 
+│ This can have several reasons:
+│ * you are using an unsupported platform: this version of CUDA.jl
+│   only supports Linux (x86_64, aarch64, ppc64le) and Windows (x86_64),
+│   while your platform was identified as x86_64-linux-gnu-libgfortran5-cxx11-libstdcxx30-cuda+none-julia_version+1.10.2-cuda_local+false;
+│   was not available (i.e., a container, or an HPC login node).
+│   in that case, you need to specify which CUDA version to use
+│   by calling `CUDA.set_runtime_version!`;
+│ * you requested use of a local CUDA toolkit, but not all
+│   required components were discovered. try running with
+│   JULIA_DEBUG=all in your environment for more details.
+│ 
+│ For more details, refer to the CUDA.jl documentation at
+│ https://cuda.juliagpu.org/stable/installation/overview/
+└ @ CUDA ~/.julia/packages/CUDA/htRwP/src/initialization.jl:82
+```
+
+Set the runtime manually:
+```
+julia> CUDA.set_runtime_version!(v"12.1.0") 
+[ Info: Configure the active project to use CUDA 12.1; please re-start Julia for this to take effect.
+```
+
+References:
+
+https://discourse.julialang.org/t/cuda-could-not-find-an-appropiate-cuda-runtime-to-use/97201/5
+
+
 # Help
 
 For help and question contact the friendly folks at https://discourse.julialang.org/.
