@@ -41,7 +41,7 @@ using IJulia
 ```
 The last command gives you the path to the `jupyter` program, for example `"/gpfs/home/acad/ulg-gher/abarth/.local/bin/jupyter"`.
 
-## Run on frontal node
+## Run on the frontal node
 
 Simple data preparation tasks can be done on the frontal node as long as they do not require much resources:
 
