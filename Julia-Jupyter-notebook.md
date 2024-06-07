@@ -4,17 +4,20 @@
 
 ## Connect to Lucia with port-forwarding
 
-On your Laptop/PC setup the port forwarding
+You need to first configure SSH as described [here](https://support.ceci-hpc.be/doc/_contents/QuickStart/ConnectingToTheClusters/FromAUnixComputer.html).
+
+Assuming that you can already connect to lucia with `ssh lucia`, on your Laptop/PC, connect to lucia with port forwarding:
 
 ```    
 ssh -L 9999:localhost:9999 lucia
 ```
 
-If the port 9999 is already used, you can use a different number (the port number should be larger than 1024).
+If the port 9999 is already used, you can use a different number (the port number should be larger than 1024) and adapt all port numbers below  accordingly.
+
 
 ## Install jupyter notebook
 
-Run the following shell commands:
+Run the following shell commands to install `jupyter`:
 
 ```bash
 pip install -U --user pip
@@ -24,13 +27,13 @@ pip install --user jupyter
 export JUPYTER=$(which jupyter)
 ```
 
-Run the following julia commands:
+Run the following julia commands to install `IJulia`:
 
 ```julia
 using Pkg
 Pkg.add("IJulia")
 using IJulia
-IJulia.JUPYTER
+@show IJulia.JUPYTER
 ```
 The last command give your the path to the jupyter program, for example `"/gpfs/home/acad/ulg-gher/abarth/.local/bin/jupyter"`.
 
@@ -42,18 +45,18 @@ Simple data preparation can be done on the Frontal node as long as they do not r
 jupyter notebook  --no-browser --port=9999
 ```
 
-open the link (e.g. `http://localhost:9999/?token=LONG_LONG_TOKEN`) as instructed
+Then open the link (e.g. `http://localhost:9999/?token=LONG_LONG_TOKEN`) in your web-browser as instructed.
 
 ## Run on compute nodes
 
 Start `jupyter notebook` for example with:
 
 ```bash
-srun --account=ACCOUNT_NAME --job-name=notebook --partition debug-gpu --gres=gpu:1 --time=1:00:00  --mem-per-cpu=6000  --ntasks=1 --cpus-per-task=1 --pty jupyter notebook  --no-browser --port=9999
+srun --account=ACCOUNT_NAME --job-name=notebook --partition debug-gpu --gres=gpu:1 --time=1:00:00  --mem-per-cpu=6000  --ntasks=1 --cpus-per-task=1 --pty jupyter notebook --no-browser --port=9999
 ```
-You may need to adapt the options `--time`, `--mem-per-cpu`, `--ntasks`, `--cpus-per-task` (see https://support.ceci-hpc.be/doc/_contents/QuickStart/SubmittingJobs/SlurmTutorial.html). 
+You may need to adapt the options `--account`, `--time`, `--mem-per-cpu`, `--ntasks`, `--cpus-per-task`... (see https://support.ceci-hpc.be/doc/_contents/QuickStart/SubmittingJobs/SlurmTutorial.html). 
 
-Enable port forwarding from frontal to the compute node in a separate SSH session by running this command on the frontal system
+Enable port forwarding from frontal to the compute node in an additional *separate SSH session* by running this command on the frontal system
 
 ```bash
 ssh -L 9999:localhost:9999 cnaXYZ
@@ -70,7 +73,7 @@ where `cnaXYZ` is the allocated compute node as reported by the shell command `s
 
 # Free resource
 
-Hit `Control-C` in the terminal where you lanched `jupyter notebook` wuth `srun`
+Hit `Control-C` in the terminal where you lanched `jupyter notebook` wuth `srun`.
 Verify that the resource is freed with on the frontal:
 
 ```bash
