@@ -6,13 +6,14 @@
 
 You need to first configure SSH as described [here](https://support.ceci-hpc.be/doc/_contents/QuickStart/ConnectingToTheClusters/FromAUnixComputer.html).
 
-Assuming that you can already connect to lucia with `ssh lucia`, on your Laptop/PC, connect to lucia with port forwarding:
+Assuming that you can already connect to lucia with `ssh lucia`, on your laptop/PC, connect to lucia with port forwarding:
 
 ```    
 ssh -L 9999:localhost:9999 lucia
 ```
 
-If the port 9999 is already used, you can use a different number (the port number should be larger than 1024) and adapt all port numbers below  accordingly.
+If the port 9999 is already used, you can use a different number and adapt all port numbers below  accordingly.
+The port number should be larger than 1024.
 
 
 ## Install jupyter notebook
@@ -35,11 +36,11 @@ Pkg.add("IJulia")
 using IJulia
 @show IJulia.JUPYTER
 ```
-The last command give your the path to the jupyter program, for example `"/gpfs/home/acad/ulg-gher/abarth/.local/bin/jupyter"`.
+The last command gives you the path to the `jupyter` program, for example `"/gpfs/home/acad/ulg-gher/abarth/.local/bin/jupyter"`.
 
-## Run on Frontal
+## Run on frontal node
 
-Simple data preparation can be done on the Frontal node as long as they do not require much resources:
+Simple data preparation tasks can be done on the frontal node as long as they do not require much resources:
 
 ```
 jupyter notebook  --no-browser --port=9999
@@ -49,7 +50,7 @@ Then open the link (e.g. `http://localhost:9999/?token=LONG_LONG_TOKEN`) in your
 
 ## Run on compute nodes
 
-Start `jupyter notebook` for example with:
+Start `jupyter notebook` via the SLURM command `srun` for example with:
 
 ```bash
 srun --account=ACCOUNT_NAME --job-name=notebook --partition debug-gpu --gres=gpu:1 --time=1:00:00  --mem-per-cpu=6000  --ntasks=1 --cpus-per-task=1 --pty jupyter notebook --no-browser --port=9999
@@ -74,7 +75,7 @@ where `cnaXYZ` is the allocated compute node as reported by the shell command `s
 # Free resource
 
 Hit `Control-C` in the terminal where you lanched `jupyter notebook` wuth `srun`.
-Verify that the resource is freed with on the frontal:
+Verify that the resources are freed with the following command to be run on the frontal node:
 
 ```bash
 squeue --me
