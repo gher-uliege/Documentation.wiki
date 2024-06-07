@@ -2,9 +2,10 @@
 > [!IMPORTANT]  
 > Please do not forget to free CPU/GPU/... resources to not unnecessarily deplete the computation time budget
 
-## Connect to Lucia with port-forwarding
+## Connect to the cluster with port-forwarding
 
-You need to first configure SSH as described [here](https://support.ceci-hpc.be/doc/_contents/QuickStart/ConnectingToTheClusters/FromAUnixComputer.html).
+You need to first configure SSH as described [CECI documentation](https://support.ceci-hpc.be/doc/_contents/QuickStart/ConnectingToTheClusters/FromAUnixComputer.html).
+and the [Lucia documentation](https://www.ceci-hpc.be/clusters.html#lucia).
 
 Assuming that you can already connect to lucia with `ssh lucia`, on your laptop/PC, connect to lucia with port forwarding:
 
