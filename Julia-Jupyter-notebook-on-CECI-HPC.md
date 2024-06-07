@@ -26,6 +26,8 @@ pip install -U --user pip
 which pip
 # should be ~/.local/bin/pip
 pip install --user jupyter
+which jupyter
+# should be ~/.local/bin/jupyter
 export JUPYTER=$(which jupyter)
 ```
 
