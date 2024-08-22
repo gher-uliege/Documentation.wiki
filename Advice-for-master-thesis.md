@@ -23,6 +23,9 @@ General comments
     acknowledged and cited.
 -   The manuscript should contain enough details so that your results
     can be **reproduced**. Avoid vague or ambiguous language.
+-   For oceanography students, please read also the [description of the master thesis](https://www.programmes.uliege.be/cocoon/en/cours/SMEM0003-1.html)
+
+
 
 Figures
 -------
