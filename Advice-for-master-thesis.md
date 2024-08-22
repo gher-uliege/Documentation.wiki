@@ -38,7 +38,7 @@ Figures
 ```julia
 using PyPlot
 
-# figure of the size 5 in x 3.8 in for example
+# figure of the size 5 in x 3.8 in for example (1 in = 2.54 cm)
 figure(figsize=(5,3.8))  # default is 6.4 in x 4.8 in
 plot(1:10)
 xlabel("foo")
@@ -59,18 +59,16 @@ ylabel("bar",size=16)
 title("title",size=20)
 ```
 
-In Matlab,
-    use command
+In Matlab/Octave, use the commands
 
 ```matlab
 set(gca,'fontsize',14)
 xlabel('texte','fontsize',14)
 ```
 
-
-
 -   All figures and tables should be **referenced** in the manuscript
     and adequately **discussed**.
+-   Prefer vector format  (such as EPS, PDF, SVG...) for line or contour plots. For high-resolution images plotted with e.g. `pcolor` (and similar), vector formats can produce prohibitively large files. For such figures, the PNG format is better (but making sure that the text is not blurry). JPEG should only be used for photographs. 
 
 Bibliography
 ------------
@@ -101,6 +99,7 @@ Bibliography
 -   If you copy/paste references, check the dash (**-**), apostrophe
     (\'\'\' \' \'\'\') or words containing **fi**, **ff**, \... as these
     characters may be wrongly interpreted in LaTeX.
+
 
 Oral presentation
 =================
