@@ -30,10 +30,26 @@ Figures
 -   All axis should have **labels** (including units) for the x- and
     y-axis.
 -   Figures should have **legends** (including units).
--   Labels should be large enough to be read on a A4 paper.  For PyPlot in Julia:
+-   Labels should be large enough to be readable once the master thesis is printed (i.e. the reader cannot zoom).  Either one reduces the size of the figure so that image does not has to be scaled down when it is inserted in the document or one increases the font size of all text elements (labels, titles, legends...).  PyPlot in Julia:
+
+```
+using PyPlot
+
+# figure of the size 5 in x 3.8 in for example
+figure(figsize=(5,3.8))  # default is 6.4 in x 4.8 in
+plot(1:10)
+xlabel("foo")
+ylabel("bar")
+title("title")
+savefig("figure.eps") # preferable format for LaTeX
+savefig("figure.png",dpi=200) # default dpi is 100
+```
+
+Or
 
 ```julia
 using PyPlot
+
 plot(1:10)
 xlabel("foo",size=16)
 ylabel("bar",size=16)
