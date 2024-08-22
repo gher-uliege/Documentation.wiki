@@ -32,7 +32,7 @@ Figures
 -   Figures should have **legends** (including units).
 -   Labels should be large enough to be readable once the master thesis is printed (i.e. the reader cannot zoom).  Either one reduces the size of the figure so that image does not has to be scaled down when it is inserted in the document or one increases the font size of all text elements (labels, titles, legends...).  PyPlot in Julia:
 
-```
+```julia
 using PyPlot
 
 # figure of the size 5 in x 3.8 in for example
