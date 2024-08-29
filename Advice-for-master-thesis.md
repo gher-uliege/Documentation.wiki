@@ -28,7 +28,7 @@ General comments
 Text
 ----
 
-- I you plan to use a large language model like CharGPT make sure to read the [ULiège Charter for the use of generative artificial intelligence in academic work](https://www.student.uliege.be/cms/c_19230399/en/uliege-charter-for-the-use-of-generative-artificial-intelligence-in-academic-work)
+- I you plan/are tempted to use a large language model like ChatGPT make sure to read the [ULiège Charter for the use of generative artificial intelligence in academic work](https://www.student.uliege.be/cms/c_19230399/en/uliege-charter-for-the-use-of-generative-artificial-intelligence-in-academic-work)
 - Numbers:
     * two millions should be written as $2 \times 10^6$ or $2\ 000\ 000$ but __not__ $2e^6$, $2.10^6$, $2e6$. 
     * Do not use comma (,) as the decimal separator in English.
