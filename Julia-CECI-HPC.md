@@ -108,6 +108,18 @@ Multiprocessing using the system MPI libraries.
 
 #### Installation
 
+Load the module
+
+```bash
+module load EasyBuild/2023a OpenMPI/4.1.5-NVHPC-23.7-CUDA-12.2.0
+```
+
+```bash
+which mpiexec
+# output 
+# /gpfs/softs/easybuild/2023a/software/OpenMPI/4.1.5-NVHPC-23.7-CUDA-12.2.0/bin/mpiexec
+```
+
 Install the julia package `MPI` and `MPIPreferences`:
 
 ```
