@@ -160,9 +160,9 @@ Hello world, I am rank 0 of 4
 Hello world, I am rank 1 of 4
 ```
 
-Test with julia v1.11.0, MPI.jl v0.20.22,  MPIPreferences.jl v0.1.11 on lucia.
+Tested with julia v1.11.0, MPI.jl v0.20.22, MPIPreferences.jl v0.1.11 on lucia.
 
-For more information visit https://juliaparallel.github.io/MPI.jl/stable/configuration/.
+For more information, visit https://juliaparallel.github.io/MPI.jl/stable/configuration/.
 
 
 ## CUDA
