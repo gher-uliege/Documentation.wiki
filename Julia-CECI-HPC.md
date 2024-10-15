@@ -108,65 +108,47 @@ Multiprocessing using the system MPI libraries.
 
 #### Installation
 
-Before starting Julia set the following commands (for more information visit
-https://juliaparallel.github.io/MPI.jl/stable/configuration/).
+Install the julia package `MPI` and `MPIPreferences`:
 
+```
+julia> using MPI
+julia> pathof(MPI)
+"/gpfs/home/acad/ulg-gher/abarth/.julia/packages/MPI/TKXAj/src/
+```
+
+```
+julia> using MPIPreferences
+
+julia> MPIPreferences.use_system_binary()
+┌ Info: MPI implementation identified
+│   libmpi = "libmpi_cray"
+│   version_string = "MPI VERSION    : CRAY MPICH version 8.1.26.13 (ANL base 3.4a2)\nMPI BUILD INFO : Mon Apr 17 15:23 2023 (git hash 429479e)\n"
+│   impl = "CrayMPICH"
+│   version = v"8.1.26"
+└   abi = "MPICH"
+┌ Info: MPIPreferences changed
+│   binary = "system"
+│   libmpi = "libmpi_cray"
+│   abi = "MPICH"
+│   mpiexec = "mpiexec"
+│   preloads = Any[]
+└   preloads_env_switch = nothing
+```
+Sample MPI program in julia:
 
 ```bash
-module load OpenMPI
-export JULIA_MPI_PATH="$EBROOTOPENMPI"
-export JULIA_MPI_BINARY=system
-export JULIA_MPIEXEC=srun
+cat > test_mpi.jl  <<EOF
+using MPI
+MPI.Init()
+comm = MPI.COMM_WORLD
+println("Hello world, I am $(MPI.Comm_rank(comm)) of $(MPI.Comm_size(comm))")
+MPI.Barrier(comm)
+EOF
 ```
-Then start julia and install the julia MPI package:
-
-```julia
-using Pkg
-Pkg.add("MPI")
-Pkg.build("MPI"; verbose=true)
-```
-
-Output should be similar to:
-
-```bash
-    Building MPI → `~/.julia/scratchspaces/44cfe95a-1eb2-52ea-b672-e2afdf69b78f/e4549a5ced642a73bd8ba2dd1d3b1d30b3530d94/build.log`
-[ Info: using system MPI                             ]  0/1
-┌ Info: Using implementation
-│   libmpi = "/opt/cecisw/arch/easybuild/2020a/software/OpenMPI/4.0.5-GCC-9.3.0/lib/libmpi"
-│   mpiexec_cmd = `srun`
-└   MPI_LIBRARY_VERSION_STRING = "Open MPI v4.0.5, package: Open MPI soft@nic5-login1 Distribution, ident: 4.0.5, repo rev: v4.0.5, Aug 26, 2020\0"
-┌ Info: MPI implementation detected
-│   impl = OpenMPI::MPIImpl = 2
-│   version = v"4.0.5"
-└   abi = "OpenMPI"
-```
-#### Test script
-
-File `submit_julia_mpi.sh`:
-
-```bash
-#!/bin/bash                                                                                                                                                                                                                                                                                                      
-module load Julia/1.6.1-linux-x86_64                                                                                                                                  
-module load OpenMPI/4.0.5-GCC-9.3.0                                                                                                                                   
-# note: srun fails here on nic5
-mpirun julia "$@"
-```
-
-Julia script `hello.jl`:
-
-```julia
-using MPI                                                                                                                                                             
-MPI.Init()                                                                                                                                                            
-                                                                                                                                                                      
-comm = MPI.COMM_WORLD                                                                                                                                                 
-print("Hello world, I am rank $(MPI.Comm_rank(comm)) of $(MPI.Comm_size(comm))\n")                                                                                    
-MPI.Barrier(comm)     
-```
-
 Run as:
 
 ```bash
-sbatch --ntasks=4 --time=1:00:00 --mem-per-cpu=1000 submit_julia_mpi.sh hello.jl
+srun --account=YOUR_ACCOUNT --job-name=test --partition debug --time=1:00:00  --mem-per-cpu=700M  --ntasks=4  julia test_mpi.jl
 ```
 
 Expected output:
@@ -178,6 +160,9 @@ Hello world, I am rank 0 of 4
 Hello world, I am rank 1 of 4
 ```
 
+Test with julia v1.11.0, MPI.jl v0.20.22,  MPIPreferences.jl v0.1.11 on lucia.
+
+For more information visit https://juliaparallel.github.io/MPI.jl/stable/configuration/.
 
 
 ## CUDA
