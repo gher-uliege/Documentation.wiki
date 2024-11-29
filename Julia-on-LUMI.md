@@ -1,4 +1,7 @@
 
+
+## Convolutions
+
 A simple convolution:
 
 ```julia
@@ -28,4 +31,13 @@ export MIOPEN_USER_DB_PATH="/tmp/my-miopen-cache"
 export MIOPEN_CUSTOM_CACHE_DIR=${MIOPEN_USER_DB_PATH}
 rm -rf ${MIOPEN_USER_DB_PATH}
 mkdir -p ${MIOPEN_USER_DB_PATH}
+```
+
+
+## Monitor GPU
+
+Replace `<node_name>` with the actual node identifier and `<jobid>` with the ID of your SLURM job
+
+```
+srun --overlap --pty --jobid=<jobid> -w <node_name> rocm-smi --showuse
 ```
