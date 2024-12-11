@@ -4,7 +4,7 @@ Manuscript
 General comments
 ----------------
 
--   Before you write, read (a lot of) papers. It is essential to know the state of the art in your domain, and helps to adopt a scientific writing style (clear, unambiguous, concise, citing prior work,...). 
+-   Before you write, **read** (a lot of) papers. It is essential to know the state of the art in your domain, and helps to adopt a scientific writing style (clear, unambiguous, concise, citing prior work,...). 
 -   Use a clearly defined structure of the manuscripts (e.g. abstract,
     introduction, methods, results, conclusions, bibliography,\...).
 -   The conclusions section is probably the most important part.
