@@ -189,7 +189,55 @@ Then start a julia session and install the packages your need e.g. `]add CUDA cu
 To make good use a GPU, one need to use [multiple threads](https://docs.julialang.org/en/v1/manual/multi-threading/) in julia by starting julia with e.g. `julia -t 4` for 4 threads.
 
 
+## CUDA+MPI
 
+```
+srun --account=dincae --job-name=test --partition debug-gpu --gres=gpu:1 --time=2:00:00  --mem-per-cpu=10000  --ntasks=1 --cpus-per-task=1 --pty bash -i
+
+module load EasyBuild/2023a OpenMPI/4.1.5-NVHPC-23.7-CUDA-12.2.0
+julia --project=.
+```
+
+
+```julia
+using CUDA; CUDA.set_runtime_version!(local_toolkit=true)
+
+```
+
+```
+julia> using  CUDA; CUDA.versioninfo()
+Precompiling CUDA...
+  3 dependencies successfully precompiled in 52 seconds. 97 already precompiled.
+CUDA runtime 12.2, local installation
+CUDA driver 12.8
+NVIDIA driver 570.86.15
+
+CUDA libraries: 
+- CUBLAS: 12.2.1
+- CURAND: 10.3.3
+- CUFFT: 11.0.8
+- CUSOLVER: 11.5.0
+- CUSPARSE: 12.1.1
+- CUPTI: 2023.2.0 (API 20.0.0)
+- NVML: 12.0.0+570.86.15
+
+Julia packages: 
+- CUDA: 5.6.1
+- CUDA_Driver_jll: 0.10.4+0
+- CUDA_Runtime_jll: 0.15.5+0
+- CUDA_Runtime_Discovery: 0.3.5
+
+Toolchain:
+- Julia: 1.11.2
+- LLVM: 16.0.6
+
+Preferences:
+- CUDA_Runtime_jll.local: true
+
+1 device:
+  0: NVIDIA A100-SXM4-40GB (sm_80, 39.490 GiB / 40.000 GiB available)
+
+```
 
 # Issues
 
