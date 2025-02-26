@@ -194,7 +194,7 @@ To make good use a GPU, one need to use [multiple threads](https://docs.julialan
 ```
 srun --account=dincae --job-name=test --partition debug-gpu --gres=gpu:1 --time=2:00:00  --mem-per-cpu=10000  --ntasks=1 --cpus-per-task=1 --pty bash -i
 
-module load EasyBuild/2023a OpenMPI/4.1.5-NVHPC-23.7-CUDA-12.2.0
+module load EasyBuild/2023a OpenMPI/4.1.5-NVHPC-23.7-CUDA-12.2.0 cuDNN/8.9.2.26-CUDA-12.2.0
 julia --project=.
 ```
 
