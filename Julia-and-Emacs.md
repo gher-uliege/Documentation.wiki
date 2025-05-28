@@ -4,10 +4,14 @@
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 (package-initialize)
+
 (require 'eglot-jl)
+(require 'use-package)
+
 (setq eglot-connect-timeout 6000)
 (setq eglot-autoreconnect nil)
 (eglot-jl-init)
+
 
 (use-package julia-ts-mode
   :ensure t
