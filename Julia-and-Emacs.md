@@ -1,3 +1,5 @@
+Install emacs (tested with version 29.3) and julia
+
 # MELPA
 
 ```lisp
@@ -11,7 +13,6 @@
 (setq eglot-connect-timeout 6000)
 (setq eglot-autoreconnect nil)
 (eglot-jl-init)
-
 
 (use-package julia-ts-mode
   :ensure t
