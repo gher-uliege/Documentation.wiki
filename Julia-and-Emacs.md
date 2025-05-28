@@ -1,7 +1,30 @@
 # MELPA
 
+```lisp
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+(package-initialize)
+(require 'eglot-jl)
+(setq eglot-connect-timeout 6000)
+(setq eglot-autoreconnect nil)
+(eglot-jl-init)
 
-# 
+(use-package julia-ts-mode
+  :ensure t
+  :mode "\\.jl$")
+
+(use-package treesit-auto
+  :config
+  (global-treesit-auto-mode))
+
+(setq treesit-auto-install 'prompt)
+```
+
+> [!NOTE]  
+> Check the package information about the minimum emacs version supported
+
+
+
 
 # Key bindings
 
