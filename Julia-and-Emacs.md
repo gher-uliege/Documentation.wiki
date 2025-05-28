@@ -61,4 +61,6 @@
 
 
 References:
+
 https://github.com/tpapp/julia-repl
+https://github.com/non-Jedi/eglot-jl
