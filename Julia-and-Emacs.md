@@ -1,6 +1,8 @@
 Install emacs (tested with version 29.3) and julia
 
-# MELPA
+# Configure emacs
+
+Copy the following in your `~/.emacs` file (create the file if it does not already exist):
 
 ```lisp
 (require 'package)
