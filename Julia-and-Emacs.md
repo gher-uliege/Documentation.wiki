@@ -7,22 +7,22 @@ Install emacs (tested with version 29.3) and julia
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 (package-initialize)
 
-(require 'eglot-jl)
 (require 'use-package)
+(use-package company  :ensure t)
+(use-package julia-mode  :ensure t  :mode "\\.jl$")
+(use-package julia-repl  :ensure t)
+(use-package eglot-jl  :ensure t)
 
 (setq eglot-connect-timeout 6000)
 (setq eglot-autoreconnect nil)
-(eglot-jl-init)
+(setq ring-bell-function 'ignore)
 
-(use-package julia-ts-mode
-  :ensure t
-  :mode "\\.jl$")
+(add-hook 'julia-mode-hook 'julia-repl-mode)
+(add-hook 'julia-mode-hook 'company-mode)
 
-(use-package treesit-auto
-  :config
-  (global-treesit-auto-mode))
-
-(setq treesit-auto-install 'prompt)
+(add-hook 'julia-mode-hook (lambda ()
+                             (eglot-jl-init)
+                             (eglot-ensure)))
 ```
 
 > [!NOTE]  
