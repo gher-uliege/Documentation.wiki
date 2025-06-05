@@ -1,6 +1,6 @@
-Install emacs (tested with version 29.3) and julia
+Install Emacs (tested with version 29.3) and julia
 
-# Configure emacs
+# Configure Emacs
 
 Copy the following in your `~/.emacs` file (create the file if it does not already exist):
 
@@ -28,9 +28,7 @@ Copy the following in your `~/.emacs` file (create the file if it does not alrea
 ```
 
 > [!NOTE]  
-> Check the package information about the minimum emacs version supported
-
-
+> Check the package information about the minimum Emacs version supported
 
 
 # Key bindings
@@ -65,5 +63,6 @@ Copy the following in your `~/.emacs` file (create the file if it does not alrea
 
 References:
 
-https://github.com/tpapp/julia-repl
-https://github.com/non-Jedi/eglot-jl
+* https://github.com/tpapp/julia-repl
+* https://github.com/non-Jedi/eglot-jl
+
