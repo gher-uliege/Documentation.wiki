@@ -36,6 +36,10 @@ Text
     * Do not use comma (,) as the decimal separator in English.
 - Use a scientific writing style.
 - Be careful to use the [appropriate tense](https://www.nature.com/scitable/topicpage/effective-writing-13815989/), in particular use the present tense to express general truths.
+- Acronyms:
+     * Define all acronym at the first use 
+     * No need to define acronyms that you do not reuse
+     * Do not overuse acronyms in a sentense  
 
 
 Figures
