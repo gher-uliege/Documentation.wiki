@@ -30,11 +30,12 @@ General comments
 Text
 ----
 
-- I you plan/are tempted to use a large language model like ChatGPT make sure to read the [ULiège Charter for the use of generative artificial intelligence in academic work](https://www.student.uliege.be/cms/c_19230399/en/uliege-charter-for-the-use-of-generative-artificial-intelligence-in-academic-work). Ask your promotor and jury and be transparent on how you plan to use it.
+- I you plan/are tempted to use a large language model like ChatGPT, Gemini,... make sure to read the [ULiège Charter for the use of generative artificial intelligence in academic work](https://www.student.uliege.be/cms/c_19230399/en/uliege-charter-for-the-use-of-generative-artificial-intelligence-in-academic-work). Ask your promotor and jury and be transparent on how you plan to use it.
 - Numbers:
     * two millions should be written as 2 × 10⁶ or 2 000 000 but __not__ 2e⁶, 2.10⁶, 2e6. 
     * Do not use comma (,) as the decimal separator in English.
-
+- Use a scientific writing style.
+- Be careful to use the [appropriate tense](https://www.nature.com/scitable/topicpage/effective-writing-13815989/), in particular use the present tense to express general truths.
 
 
 Figures
@@ -123,6 +124,11 @@ Oral presentation
 -   Check the size of the illustrations.
 -   Use well contrasted colors (e.g., black text on white background).
     On some projectors green is quite pale.
--   Make sure that you stay withing the allotted time. It is often not possible to show all your results.
+-   Make sure that you stay within the allotted time. It is often not possible to show all your results.
 -   Figures should have units and labels on their axes 
 -   Numbering your slides makes it easier to ask questions on specific slides
+
+
+More information:
+
+https://www.nature.com/scitable/topicpage/effective-writing-13815989/
