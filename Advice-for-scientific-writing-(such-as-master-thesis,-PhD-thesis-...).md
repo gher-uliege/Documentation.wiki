@@ -15,7 +15,7 @@ General comments
     of your immediate field of research.
 -   It should be clear what you have done and what your colleagues have
     contributed to your work.
--   Do not use a model or a tool (e.g. DIVA, Dineof, ROMS\...) as a
+-   Do not use a model or a tool (e.g. DIVA, DINEOF, ROMS,...) as a
     black box and give sufficiently details to describe them (possibly
     including equations, parameter values, relevant citations\...).
 -   Do not neglect the **interpretation** and **validation** of your
@@ -39,16 +39,16 @@ Text
 - Acronyms:
      * Define all acronym at the first use 
      * No need to define acronyms that you do not reuse
-     * Do not overuse acronyms in a sentense  
+     * Do not overuse acronyms in a sentence  
 
 
 Figures
 -------
 
--   All axis should have **labels** (including units) for the x- and
+-   All axes should have **labels** (including units) for the x- and
     y-axis.
 -   Figures should have **legends** (including units).
--   Labels should be large enough to be readable once the master thesis is printed (i.e. the reader cannot zoom).  Either one reduces the size of the figure so that image does not has to be scaled down when it is inserted in the document or one increases the font size of all text elements (labels, titles, legends...).  PyPlot in Julia:
+-   Labels should be large enough to be readable once the master thesis is printed (i.e. the reader cannot zoom).  Either one reduces the size of the figure so that the image does not have to be scaled down when it is inserted in the document or one increases the font size of all text elements (labels, titles, legends...).  PyPlot in Julia:
 
 ```julia
 using PyPlot
@@ -90,13 +90,13 @@ Bibliography
 
 -   Statements and findings that do not come from your own research
     should include a reference to the original article.
--   Avoid citation of \"grey\" literature (i.e. unpublished reports, web
+-   Avoid citation of \"gray\" literature (i.e. unpublished reports, web
     pages, \...) and use peer-reviewed research articles and books
     instead.
 -   Bibliography should be **uniform** and **complete**.
--   Never cut and paste text from another source except for short
+-   Never cut-and-paste text from another source except for short
     citations (clearly labelled as such).
--   For LaTex user, it is recommended to use
+-   For LaTeX user, it is recommended to use
     [natbib](http://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#Natbib)
     and
     [BibTeX](http://en.wikibooks.org/wiki/LaTeX/Bibliography_Management#BibTeX).
@@ -109,7 +109,7 @@ Bibliography
 `title = {{Four-dimensional ensemble Kalman filtering}},`
 
 -   Double-check special characters (e.g. ø, é, ä, ...). Use either
-    LaTeX commands (Alvera-Azc\\\'{a}rate) or the package inputenc
+    LaTeX commands (Alvera-Azc\\\'{a}rate) or the package `inputenc`
     (`\usepackage[ansinew]{inputenc}`).
 -   If you copy/paste references, check the dash (**-**), apostrophe
     (\'\'\' \' \'\'\') or words containing **fi**, **ff**, \... as these
