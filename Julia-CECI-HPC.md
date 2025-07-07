@@ -9,7 +9,7 @@ module spider julia
 After loading the module, julia will be available:
 
 ```bash
-module load Julia/1.6.1-linux-x86_64
+module load tis/2018.01 Julia/1.10.4-linux-x86_64
 ```
 
 If julia is not installed at the need version, you might ask the system administrator to install it or install it [yourself](https://docs.julialang.org/en/v1/manual/installation/#Mac-and-Linux). 
@@ -58,7 +58,7 @@ https://docs.julialang.org/en/v1/manual/distributed-computing/
 
 ## Multithreading
 
-Multithreading is equivalent to OpenMP-style programming. To start an interactive session with 4 threads one can use:
+Multithreading is equivalent to OpenMP-style programming. To start an interactive session with 4 threads, one can use:
 
 ```bash
 srun --cpus-per-task=4 --mem-per-cpu=1000  --time=1:00:00 --pty julia --threads=4
