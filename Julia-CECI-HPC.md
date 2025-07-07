@@ -1,12 +1,18 @@
 # Loading Julia:
 
+Check if julia is already available on the cluster by running:
+
+```module
+module spider julia
+```
+
 After loading the module, julia will be available:
 
 ```bash
 module load Julia/1.6.1-linux-x86_64
 ```
-Check the latest installed version with `module spider julia`.
 
+If julia is not installed at the need version, you might ask the system administrator to install it or install it [yourself](https://docs.julialang.org/en/v1/manual/installation/#Mac-and-Linux). 
 
 # Julia with Revise.jl
 
