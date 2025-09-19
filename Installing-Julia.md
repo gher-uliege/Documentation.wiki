@@ -1,5 +1,6 @@
 # Julia
 
+* To install julia follow the [instructions here](https://julialang.org/install/)
 * If you have a problem installing Julia, consult the page https://julialang.org/downloads/platform/  (note that on Windows, I do not recommend modifying the PATH environment variable)
 
 # Potential issues
