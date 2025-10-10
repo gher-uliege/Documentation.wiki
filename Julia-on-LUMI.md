@@ -42,6 +42,68 @@ Replace `<node_name>` with the actual node identifier and `<jobid>` with the ID 
 srun --overlap --pty --jobid=<jobid> -w <node_name> rocm-smi --showuse
 ```
 
+## Monitor CPU
+
+```
+srun --overlap --pty --jobid=13486921 top
+```
+
+# Interactive use 
+
+See ~/.julia/dev/FlowMatching/examples/training.sh
+
+```
+salloc --account=project_465001568  --partition dev-g --nodes=1 --gpus=1 --ntasks=1  --time=2:00:00  --mem-per-cpu=25G
+
+
+```
+
+Prepare interactive session:
+
+```
+export MIOPEN_USER_DB_PATH="/tmp/my-miopen-cache-$USER-$$"
+export MIOPEN_CUSTOM_CACHE_DIR="$MIOPEN_USER_DB_PATH"
+rm -rf "$MIOPEN_USER_DB_PATH"
+mkdir -p "$MIOPEN_USER_DB_PATH"
+
+DEPOT_FILE=$HOME/julia-depot-FlowMatching.tar.xz
+DEPOT="/tmp/$(basename "${DEPOT_FILE%.tar.xz}")-$USER"
+
+export JULIA_NUM_THREADS="$SLURM_CPUS_PER_TASK"
+export JULIA_DEPOT_PATH="$HOME/.julia:$DEPOT:$JULIA_DEPOT_PATH"
+export JULIA_HISTORY="$HOME/.julia/logs/repl_history.jl"
+if [ -e Project.toml ]; then
+    export JULIA_PROJECT="$PWD"
+fi
+
+# https://docs.lumi-supercomputer.eu/development/compiling/prgenv/#gpu-aware-mpi
+export MPICH_GPU_SUPPORT_ENABLED=1
+# on each node but only once per node
+echo "extracting $DEPOT_FILE"
+srun flock --nonblock --conflict-exit-code=0 "/tmp/julia-depot-lock-$SLURM_JOBID" tar -xf $DEPOT_FILE -C /tmp
+
+srun ls $DEPOT
+
+if [ "$SLURM_NTASKS" -gt "1" ]; then
+    export PARALLEL=true
+else
+    export PARALLEL=false
+fi
+
+#export ENABLE_JITPROFILING=1
+#srun rocprofv2 --plugin perfetto --hip-trace --hsa-trace --kernel-trace -o prof julia training.jl
+
+srun --interactive --pty julia
+
+# or 
+# srun julia some_script.jl
+```
+
+# Create depot file
+
+```
+sbatch ~/projects/bin/mkdepot
+```
 
 ### MPI 
 
