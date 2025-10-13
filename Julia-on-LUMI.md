@@ -119,3 +119,13 @@ cc --cray-print-opts=all
 
 $ mpicc --cray-print-opts=all
 -L/opt/cray/pe/cce/17.0.1/cce/x86_64/lib/pkgconfig/../ -lquadmath -lmodules -lfi -lcraymath -lf -lu -lcsup
+
+
+
+
+$ lumi-check-quota 
+$ lumi-quota 
+lumi-workspaces
+
+
+https://docs.lumi-supercomputer.eu/runjobs/lumi_env/dailymanagement/
