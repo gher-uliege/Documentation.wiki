@@ -295,7 +295,7 @@ julia> CUDA.set_runtime_version!(v"12.1.0")
 [ Info: Configure the active project to use CUDA 12.1; please re-start Julia for this to take effect.
 ```
 
-Or recompile `CUDA_Runtime_jll`:
+Or recompile `CUDA_Runtime_jll` on a *node with a GPU*:
 
 ```julia
 pkg = Base.PkgId(Base.UUID("76a88914-d11a-5bdc-97e0-2f5a05c973a2"),"CUDA_Runtime_jll")
