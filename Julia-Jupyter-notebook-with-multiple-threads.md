@@ -46,3 +46,6 @@ https://docs.julialang.org/en/v1/manual/multi-threading/#man-multithreading
 
 In general, before parallelizing a code with multithreading is advised, to check that the code is type stable and to avoid data allocation in "hot" loops (https://docs.julialang.org/en/v1/manual/performance-tips/).
 
+A code example is available here:
+https://github.com/gher-uliege/Documentation/blob/master/example_multithreading.ipynb
+
