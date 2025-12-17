@@ -1,5 +1,5 @@
 
-Julia Jupyter notebooks with more than one thread, install an additional julia kernel with environment variable `JULIA_NUM_THREADS`:
+To use Julia Jupyter notebooks with more than one thread, install an additional Julia kernel with environment variable `JULIA_NUM_THREADS`:
 
 ```julia
 using IJulia
@@ -10,20 +10,20 @@ IJulia.installkernel("Julia 8 Threads", env=Dict(
 
 Of course, you can change the number of threads. Under Linux, you can use `/proc/cpuinfo` to see the number of processors (including possibly hyper-threading):
 
-```
+```bash
 cat /proc/cpuinfo | grep processor | wc -l
 ```
 
-or with `top` and pressing `1`.
+or with the command `top` and pressing the number `1`.
 
-This creates a new directory (`~/.local/share/jupyter/kernels/julia-16-threads-1.12`) with the file `kernel.json`:
+This creates a new directory (`~/.local/share/jupyter/kernels/julia-8-threads-1.12`) with the file `kernel.json`:
 
 ```json
 {
-  "display_name":"Julia 16 Threads 1.12",
+  "display_name":"Julia 8 Threads 1.12",
   "argv":["/mnt/data1/abarth/.julia/juliaup/julia-1.12.2+0.x64.linux.gnu/bin/julia","-i","--color=yes","-e","import IJulia; IJulia.run_kernel()","{connection_file}"],
   "language":"julia",
-  "env":{"JULIA_NUM_THREADS":"16"},
+  "env":{"JULIA_NUM_THREADS":"8"},
   "interrupt_mode":"signal"
 }
 ```
@@ -44,5 +44,5 @@ using Base.Threads
 More information is available at:
 https://docs.julialang.org/en/v1/manual/multi-threading/#man-multithreading
 
-In general, before parallelizing a code with multithreading is adviced the check that the code is type stable and to avoid data allocation in "hot" loops (https://docs.julialang.org/en/v1/manual/performance-tips/).
+In general, before parallelizing a code with multithreading is advised, to check that the code is type stable and to avoid data allocation in "hot" loops (https://docs.julialang.org/en/v1/manual/performance-tips/).
 
