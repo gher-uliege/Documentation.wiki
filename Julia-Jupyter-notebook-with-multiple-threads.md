@@ -1,5 +1,5 @@
 
-To use Julia Jupyter notebooks with more than one thread, install an additional Julia kernel with environment variable `JULIA_NUM_THREADS`:
+To use Julia Jupyter notebooks with more than one thread, install an additional Julia kernel with the environment variable `JULIA_NUM_THREADS`:
 
 ```julia
 using IJulia
@@ -8,13 +8,13 @@ IJulia.installkernel("Julia 8 Threads", env=Dict(
 ))
 ```
 
-Of course, you can change the number of threads. Under Linux, you can use `/proc/cpuinfo` to see the number of processors (including possibly hyper-threading):
+Of course, you can change the number of threads. Under Linux, you can use `/proc/cpuinfo` to see the number of processors (including possible hyper-threading):
 
 ```bash
 cat /proc/cpuinfo | grep processor | wc -l
 ```
 
-or with the command `top` and pressing the number `1`.
+Alternatively, you can use the command `top` and pressing the number `1`.
 
 This creates a new directory (`~/.local/share/jupyter/kernels/julia-8-threads-1.12`) with the file `kernel.json`:
 
@@ -44,8 +44,8 @@ using Base.Threads
 More information is available at:
 https://docs.julialang.org/en/v1/manual/multi-threading/#man-multithreading
 
-In general, before parallelizing a code with multithreading is advised, to check that the code is type stable and to avoid data allocation in "hot" loops (https://docs.julialang.org/en/v1/manual/performance-tips/).
+In general, before parallelizing a code with multithreading it is advisable to check that the code is type stable and to avoid data allocation in "hot" loops (https://docs.julialang.org/en/v1/manual/performance-tips/).
 
-A code example is available here:
+A complete code example is available here:
 https://github.com/gher-uliege/Documentation/blob/master/example_multithreading.ipynb
 
