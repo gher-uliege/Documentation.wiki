@@ -3,12 +3,12 @@ Julia Jupyter notebooks with more than one thread, install an additional julia k
 
 ```julia
 using IJulia
-IJulia.installkernel("Julia 16 Threads", env=Dict(
-           "JULIA_NUM_THREADS" => "16",
+IJulia.installkernel("Julia 8 Threads", env=Dict(
+           "JULIA_NUM_THREADS" => "8",
 ))
 ```
 
-Of course, you can change the number of threads. Under Linux you can use `/proc/cpuinfo`  to see the number of processors (including possibly hyperthreading):
+Of course, you can change the number of threads. Under Linux, you can use `/proc/cpuinfo` to see the number of processors (including possibly hyper-threading):
 
 ```
 cat /proc/cpuinfo | grep processor | wc -l
