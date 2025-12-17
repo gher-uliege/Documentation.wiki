@@ -8,6 +8,13 @@ IJulia.installkernel("Julia 16 Threads", env=Dict(
 ))
 ```
 
+Of course, you can change the number of threads. Under Linux you can use `/proc/cpuinfo`  to see the number of processors (including possibly hyperthreading):
+
+```
+cat /proc/cpuinfo | grep processor | wc -l
+```
+
+or with `top` and pressing `1`.
 
 This creates a new directory (`~/.local/share/jupyter/kernels/julia-16-threads-1.12`) with the file `kernel.json`:
 
