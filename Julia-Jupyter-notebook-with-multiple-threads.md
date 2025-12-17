@@ -31,8 +31,8 @@ This creates a new directory (`~/.local/share/jupyter/kernels/julia-8-threads-1.
 The shell command `jupyter-kernelspec list` shows all installed kernels.
 
 In your Jupyter interface, you can now select the newly created kernel:
+<img width="438" height="469" alt="image" src="https://github.com/user-attachments/assets/2c719533-b308-4100-a05e-92456e63ce7c" />
 
-<img width="394" height="327" alt="image" src="https://github.com/user-attachments/assets/45b0fa9b-885d-40ef-8b63-beef3341def8" />
 
 The following julia commands let you check the number of threads:
 
