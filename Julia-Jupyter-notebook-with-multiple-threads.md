@@ -1,0 +1,41 @@
+
+Julia Jupyter notebooks with more than one thread, install an additional julia kernel with environment variable `JULIA_NUM_THREADS`:
+
+```julia
+using IJulia
+IJulia.installkernel("Julia 16 Threads", env=Dict(
+           "JULIA_NUM_THREADS" => "16",
+))
+```
+
+
+This creates a new directory (`~/.local/share/jupyter/kernels/julia-16-threads-1.12`) with the file `kernel.json`:
+
+```json
+{
+  "display_name":"Julia 16 Threads 1.12",
+  "argv":["/mnt/data1/abarth/.julia/juliaup/julia-1.12.2+0.x64.linux.gnu/bin/julia","-i","--color=yes","-e","import IJulia; IJulia.run_kernel()","{connection_file}"],
+  "language":"julia",
+  "env":{"JULIA_NUM_THREADS":"16"},
+  "interrupt_mode":"signal"
+}
+```
+
+The shell command `jupyter-kernelspec list` shows all installed kernels.
+
+In your Jupyter interface, you can now select the newly created kernel:
+
+<img width="394" height="327" alt="image" src="https://github.com/user-attachments/assets/45b0fa9b-885d-40ef-8b63-beef3341def8" />
+
+The following julia commands let you check the number of threads:
+
+```julia
+using Base.Threads
+@show Threads.nthreads()
+```
+
+More information is available at:
+https://docs.julialang.org/en/v1/manual/multi-threading/#man-multithreading
+
+In general, before parallelizing a code with multithreading is adviced the check that the code is type stable and to avoid data allocation in "hot" loops (https://docs.julialang.org/en/v1/manual/performance-tips/).
+
