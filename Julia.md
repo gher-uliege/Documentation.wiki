@@ -8,6 +8,10 @@ Julia is available at <http://julialang.org/downloads/>
 
 * [Installing Julia](Installing-Julia "wikilink")
 
+
+See https://github.com/JuliaLang/juliaup/issues/705
+
+
 Anaconda: <https://www.continuum.io/downloads>
 
 ## From source (only if you do not want the precompiled version mentioned above)
