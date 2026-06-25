@@ -18,6 +18,8 @@ Alternatively, you can use the slurm option `--account=project_465003122`.
 
 # Interactive tests
 
+We reverse 1 GPU and 8 CPU cores on the dev-g partition with 70G memory for 2 hours:
+
 ```bash
 srun --interactive --pty --partition dev-g --nodes=1 --gpus=1 --ntasks=1 --cpus-per-task=8 --time=2:00:00 --mem=70G bash
 ```
