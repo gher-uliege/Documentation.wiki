@@ -1,7 +1,12 @@
-# Configuration
+# Connection
 
 See this document to connect to LUMI via SSH:
 https://docs.lumi-supercomputer.eu/firststeps/loggingin/
+
+Also possible to access via a web GUI:
+https://www.lumi.csc.fi/pun/sys/dashboard/
+
+# Configuration
 
 It is recommended to add the following environment variable to your `.bashrc`
 
