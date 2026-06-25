@@ -28,8 +28,10 @@ Install AMDGPU
 ]add AMDGPU
 ```
 
+Some quick tests:
+
 ```
-using AMDGPU
+using AMDGPU # v2.5.1
 # Create random array of 10 000 by 10 000 elements in single precision
 A = randn(Float32,10_000,10_000);
 
