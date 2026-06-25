@@ -19,7 +19,7 @@ Alternatively, you can use the slurm option `--account=project_465003122`.
 # Interactive tests
 
 ```bash
-srun --interactive --pty   --partition dev-g --nodes=1 --gpus=1 --ntasks=1 --cpus-per-task=2  --time=2:00:00  --mem=70G bash
+srun --interactive --pty --partition dev-g --nodes=1 --gpus=1 --ntasks=1 --cpus-per-task=8 --time=2:00:00 --mem=70G bash
 ```
 
 ```bash
