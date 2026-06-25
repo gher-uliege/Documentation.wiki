@@ -233,6 +233,10 @@ lumi-workspaces
 https://docs.lumi-supercomputer.eu/runjobs/lumi_env/dailymanagement/
 
 
-## Usage on
+## Usage of allocated resources
+
+Keep track of the allocated resources at:
 
 https://puhuri-portal.neic.no
+
+The resources are allocated for the group (GHER).
