@@ -1,4 +1,21 @@
+# Configuration
 
+See this document to connect to LUMI via SSH:
+https://docs.lumi-supercomputer.eu/firststeps/loggingin/
+
+It is recommended to add the following environment variable to your `.bashrc`
+
+```bash
+export SLURM_ACCOUNT=project_465003122
+```
+
+Alternatively, you can use the slurm option `--account=project_465003122`.
+
+# Interactive tests
+
+```bash
+srun --interactive --pty   --partition dev-g --nodes=1 --gpus=1 --ntasks=1 --cpus-per-task=2  --time=2:00:00  --mem=70G bash
+```
 
 ## Convolutions
 
@@ -129,3 +146,8 @@ lumi-workspaces
 
 
 https://docs.lumi-supercomputer.eu/runjobs/lumi_env/dailymanagement/
+
+
+## Usage on
+
+https://puhuri-portal.neic.no
