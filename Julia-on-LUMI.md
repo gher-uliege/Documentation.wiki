@@ -17,6 +17,79 @@ Alternatively, you can use the slurm option `--account=project_465003122`.
 srun --interactive --pty   --partition dev-g --nodes=1 --gpus=1 --ntasks=1 --cpus-per-task=2  --time=2:00:00  --mem=70G bash
 ```
 
+```bash
+module load Local-CSC julia/1.12.0
+export JULIA_DEPOT_PATH=/tmp/julia-depot-$USER-$SLURM_JOBID:/appl/local/csc/soft/math/julia/1.12.0/share/julia
+julia
+```
+
+Install AMDGPU
+```
+]add AMDGPU
+```
+
+```
+using AMDGPU
+# Create random array of 10 000 by 10 000 elements in single precision
+A = randn(Float32,10_000,10_000);
+
+# Compute the product A A^T on the CPU
+B = @time A*A';
+#  5.052050 seconds (12 allocations: 381.473 MiB, 0.08% gc time)
+
+# The first time can be slower due to compilation overhead
+B = @time A*A';
+#  5.046070 seconds (12 allocations: 381.473 MiB, 0.02% gc time)
+
+# Transfer to GPU
+A_d = AMDGPU.roc(A);
+
+# Check the type
+typeof(A_d)
+# ROCArray{Float32, 2, AMDGPU.Runtime.Mem.HIPBuffer}
+
+# Repeat the computation
+B_d = @time A_d*A_d';
+#   3.473769 seconds (1.41 M allocations: 71.980 MiB, 14.92% compilation time)
+
+# A second time
+B_d = @time A_d*A_d';
+#  0.000217 seconds (28 allocations: 912 bytes)
+
+maximum(abs.(Array(B_d) - B))
+# 0.0703125f0
+
+maximum(abs.(B))
+# 10598.61f0
+```
+
+More information about the hardware and the used library.
+
+```
+julia> AMDGPU.versioninfo()
+[ Info: AMDGPU versioninfo
+┌───────────┬──────────────────┬───────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Available │ Name             │ Version   │ Path                                                                                                 │
+├───────────┼──────────────────┼───────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│     +     │ LLD              │ -         │ /opt/rocm-6.3.4/lib/llvm/bin/ld.lld                                                                  │
+│     +     │ Device Libraries │ -         │ /tmp/julia-depot-barthale-19521177/artifacts/0a0cad46b7dacc66387ed19e8c0f45b097f46691/amdgcn/bitcode │
+│     +     │ HIP              │ 6.3.42134 │ /opt/rocm-6.3.4/lib/libamdhip64.so                                                                   │
+│     +     │ rocBLAS          │ 4.3.0     │ /opt/rocm-6.3.4/lib/librocblas.so                                                                    │
+│     +     │ rocSOLVER        │ 3.27.0    │ /opt/rocm-6.3.4/lib/librocsolver.so                                                                  │
+│     +     │ rocSPARSE        │ 3.3.0     │ /opt/rocm-6.3.4/lib/librocsparse.so                                                                  │
+│     +     │ rocRAND          │ 4.2.0     │ /opt/rocm-6.3.4/lib/librocrand.so                                                                    │
+│     +     │ rocFFT           │ 1.0.31    │ /opt/rocm-6.3.4/lib/librocfft.so                                                                     │
+│     +     │ MIOpen           │ 3.3.0     │ /opt/rocm-6.3.4/lib/libMIOpen.so                                                                     │
+└───────────┴──────────────────┴───────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+[ Info: AMDGPU devices
+┌────┬─────────────────────┬────────────────────────┬───────────┬────────────┬───────────────┐
+│ Id │                Name │               GCN arch │ Wavefront │     Memory │ Shared Memory │
+├────┼─────────────────────┼────────────────────────┼───────────┼────────────┼───────────────┤
+│  1 │ AMD Instinct MI250X │ gfx90a:sramecc+:xnack- │        64 │ 63.984 GiB │    64.000 KiB │
+└────┴─────────────────────┴────────────────────────┴───────────┴────────────┴───────────────┘
+```
+
 ## Convolutions
 
 A simple convolution:
