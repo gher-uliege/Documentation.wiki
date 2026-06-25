@@ -102,6 +102,14 @@ julia> AMDGPU.versioninfo()
 └────┴─────────────────────┴────────────────────────┴───────────┴────────────┴───────────────┘
 ```
 
+Exercise: run this snipped on your laptop:
+
+```julia
+A = randn(Float32,10_000,10_000);
+B = @time A*A';
+```
+What is going on??
+
 ## Convolutions
 
 A simple convolution:
