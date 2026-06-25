@@ -30,7 +30,7 @@ Install AMDGPU
 
 Some quick tests:
 
-```
+```julia
 using AMDGPU # v2.5.1
 # Create random array of 10 000 by 10 000 elements in single precision
 A = randn(Float32,10_000,10_000);
@@ -63,6 +63,11 @@ maximum(abs.(Array(B_d) - B))
 
 maximum(abs.(B))
 # 10598.61f0
+
+# type ≈ as \approx<TAB>
+B ≈ Array(B_d)
+# true
+
 ```
 
 More information about the hardware and the used library.
