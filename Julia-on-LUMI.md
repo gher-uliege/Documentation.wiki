@@ -16,6 +16,18 @@ export SLURM_ACCOUNT=project_465003122
 
 Alternatively, you can use the slurm option `--account=project_465003122`.
 
+List the partitions with `sinfo`:
+```
+$ sinfo 
+PARTITION   AVAIL  TIMELIMIT  NODES  STATE NODELIST
+debug          up      30:00      1   comp nid002500
+...
+dev-g          up    3:00:00     20    mix nid[005003,005007-005010,007954-007955,007965-007977]
+dev-g          up    3:00:00     15  alloc nid[005004,005006,005015,005018,005020-005022,005024-005025,007956-007961]
+dev-g          up    3:00:00     12   idle nid[005002,005005,005011-005014,005016-005017,005023,007962-007964]
+small-g        up 3-00:00:00      5   comp nid[005034,005066,007881,007929,007945]
+...
+```
 # Interactive tests
 
 We reverse 1 GPU and 8 CPU cores on the dev-g partition with 70G memory for 2 hours:
