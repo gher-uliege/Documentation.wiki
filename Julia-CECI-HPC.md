@@ -245,6 +245,59 @@ Preferences:
 
 ```
 
+
+## AMD GPU MI300a (Lemaitre4)
+
+### Without modules
+
+Do not load any module (or clean `LD_LIBRARY_PATH`)
+
+```bash
+module purge 
+export ROCBLAS_TENSILE_LIBPATH=/opt/sw/arch/easybuild/2024a-apu/software/software/ROCm/7.2.1-GCCcore-13.3.0/lib/rocblas/library/
+export MIOPEN_LOG_LEVEL=3
+julia /home/ulg/gher/abarth/Julia/share/test-ddp-lux-reactant.jl
+```
+
+The value of `ROCBLAS_TENSILE_LIBPATH` is found by searching for the system kernel files
+
+```bash
+f=$(find -L "$EBROOTROCM" -name 'TensileLibrary*gfx942*.dat' -path '*rocblas*' 2>/dev/null | head -n1)
+echo "$f"
+export ROCBLAS_TENSILE_LIBPATH=$(dirname "$f")
+```
+
+`MIOPEN_LOG_LEVEL=3` suppresses the following warnings:
+
+```bash
+MIOpen: Warning [OpenRuntimeLibraryForDevice] CK grouped conv library not found for device gfx942: libMIOpenCKGroupedConv_gfx942.so: cannot open shared object file: No such file or directory
+MIOpen: Warning [OneHot] OneHot: label 0 out of range for 0 classes, returning all-zero vector
+MIOpen: Warning [PredictSolver] TunaNet prediction failed (lm4-w104:/__w/rockrel/rockrel/rocm-libraries/projects/miopen/src/conv/heuristics/ai_heuristics.cpp:1213: TunaNetNDModel: feature count mismatch: model expects 0, got 18); trying LGBM selector
+MIOpen: Warning [LgbmMetadata] LGBM metadata load failed (lm4-w104:/__w/rockrel/rockrel/rocm-libraries/projects/miopen/src/include/miopen/conv/heuristics/ai_heuristics.hpp:123: Unable to load file: /home/users/a/b/abarth/.julia/artifacts/ff7ee44c378ed06edf58e0915236b1153f2b9a9c/share/miopen/db/lgbm_model_meta.json); picker will abstain
+[...]
+```
+
+### With modules
+
+```
+[abarth@lm4-w104 ~]$ module load releases/2024a_apu ROCm
+[abarth@lm4-w104 ~]$ julia /home/ulg/gher/abarth/Julia/share/test-ddp-lux-reactant.jl
+ERROR: LoadError: InitError: could not load library "/home/ulg/gher/abarth/.julia/artifacts/ff7ee44c378ed06edf58e0915236b1153f2b9a9c/lib/libReactantExtra.so"
+/home/ulg/gher/abarth/.julia/artifacts/ff7ee44c378ed06edf58e0915236b1153f2b9a9c/lib/libReactantExtra.so: undefined symbol: ncclGetPeerDevicePointer
+Stacktrace:
+  [1] #dlopen#3
+    @ ./libdl.jl:120 [inlined]
+  [2] dlopen(s::String, flags::UInt32)
+    @ Base.Libc.Libdl ./libdl.jl:119
+  [3] macro expansion
+    @ ~/.julia/packages/JLLWrappers/Kp7TC/src/products/library_generators.jl:63 [inlined]
+  [4] __init__()
+    @ Reactant_jll ~/.julia/packages/Reactant_jll/KQjdU/src/wrappers/x86_64-linux-gnu-cxx11-gpu_version+10.2-gpu+rocm-mode+opt.jl:21
+  [5] run_module_init(mod::Module, i::Int64, init_reports::Nothing)
+    @ Base ./loading.jl:1495
+```
+
+
 # Issues
 
 
